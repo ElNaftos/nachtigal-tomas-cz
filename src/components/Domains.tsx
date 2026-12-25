@@ -34,7 +34,8 @@ export function Domains() {
             >
               Kromě vývoje držím několik silných českých domén. Dávají smysl
               pro nové značky, obsahové projekty nebo akvizici hotového názvu
-              s přirozenou důvěryhodností.
+              s přirozenou důvěryhodností. Na některých už běží můj projekt.
+              Ty prodám i s ním, nebo jen samotnou doménu.
             </p>
           </div>
         </FadeIn>
@@ -62,6 +63,15 @@ export function Domains() {
                 </span>
                 <span className="font-serif text-[20px] md:text-[24px] text-[var(--ink)] tracking-[-0.01em] group-hover:text-[var(--cream)] transition-colors duration-300">
                   {domain.name}
+                  {domain.project && (
+                    <span className="block mt-2 font-sans text-[13px] font-light leading-[1.5] tracking-normal text-[var(--ink-dim)]">
+                      <span className="text-[var(--cream)]">
+                        Aktivní projekt:
+                      </span>{" "}
+                      {domain.project}
+                      <span className="block">Na prodej s projektem i bez něj</span>
+                    </span>
+                  )}
                 </span>
                 <span className="hidden md:block font-sans text-[14px] font-light leading-[1.5] text-[var(--ink-dim)]">
                   {domain.description}

@@ -3,6 +3,8 @@ export type Domain = {
   name: string;
   description: string;
   subject: string;
+  /** Co na doméně právě běží. Vyplněno = na prodej s projektem i bez něj. */
+  project?: string;
 };
 
 export const domains: Domain[] = [
@@ -19,6 +21,7 @@ export const domains: Domain[] = [
     description:
       "Slovníková doména. Logistika, sklady, e-commerce, prepper komunita.",
     subject: "Zájem o doménu zásoby.cz",
+    project: "interní obchodní nástroj",
   },
   {
     idx: "A / 03",
@@ -26,6 +29,7 @@ export const domains: Domain[] = [
     description:
       "Jedinečné slovo. HR platforma, CRM, public records, networking.",
     subject: "Zájem o doménu osoby.cz",
+    project: "rodokmeny na zakázku",
   },
   {
     idx: "A / 04",
@@ -33,6 +37,7 @@ export const domains: Domain[] = [
     description:
       "Konceptuální. Cestování, lifestyle, finanční nezávislost, nábor.",
     subject: "Zájem o doménu volnost.cz",
+    project: "hledání práce podle CV",
   },
   {
     idx: "A / 05",
@@ -40,6 +45,7 @@ export const domains: Domain[] = [
     description:
       "Silná hodnotová doména. Právní služby, žurnalistika, advokacie.",
     subject: "Zájem o doménu spravedlnost.cz",
+    project: "data o fungování úřadů",
   },
   {
     idx: "A / 06",

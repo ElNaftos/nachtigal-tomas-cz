@@ -165,4 +165,40 @@ export const projects: Project[] = [
     image: "/projects/spravedlnost.cz.webp",
     accentColor: "#3E6DA6",
   },
+  {
+    number: "09",
+    name: "Osoby.cz",
+    url: "osoby.cz",
+    href: "https://osoby.cz",
+    meta: "2026 · Genealogie · Live",
+    tagline: "Rodokmeny na zakázku z matrik a archivů.",
+    description:
+      "Vlastní služba, která vyrostla z pátrání po mé rodině: od jihočeských matrik až k příbuzným v Chicagu. Web provede návštěvníka od animovaného úvodu přes ceník až k poptávce. Hotový rodokmen si může předem vyzkoušet na interaktivní ukázce s vějířem předků, mapou, časovou osou a rodinným albem. Součástí je i Fotodetektiv, nástroj, který s pomocí AI hledá stopy na starých fotografiích. Vše česky i anglicky.",
+    stats: [
+      { value: "156", label: "osob" },
+      { value: "11", label: "generací" },
+      { value: "1612", label: "první zápis" },
+    ],
+    tags: ["JavaScript", "Vercel", "OpenAI", "Stripe"],
+    image: "/projects/osoby.cz.webp",
+    accentColor: "#E4583A",
+  },
+  {
+    number: "10",
+    name: "Archa",
+    url: "elnaftos.github.io/archa",
+    href: "https://elnaftos.github.io/archa/",
+    meta: "2026 · Open source · Live",
+    tagline: "Co dělat v nouzi. I bez internetu.",
+    description:
+      "Krizový portál pro výpadek proudu, sítě nebo horší situace. Uložíte si ho do telefonu či počítače, dokud internet jede, a potom funguje i bez něj. Osm velkých tlačítek vede člověka krok za krokem, česky a na přání i nahlas. Uvnitř jsou krizové plány, frekvence rádia podle obce, mapa Česka bez signálu, návody na opravy a vybrané články z Wikipedie. Zdarma, bez přihlášení a s otevřeným kódem.",
+    stats: [
+      { value: "32", label: "plánů" },
+      { value: "17", label: "návodů" },
+      { value: "150 MB", label: "offline" },
+    ],
+    tags: ["PWA", "JavaScript", "Python", "MapLibre"],
+    image: "/projects/archa.webp",
+    accentColor: "#2F7A5F",
+  },
 ];
