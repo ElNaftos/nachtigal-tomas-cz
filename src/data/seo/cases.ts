@@ -14,6 +14,16 @@ export const caseCards: CaseCard[] = [
     text: "Prezentační web pro službu v oblasti zdravotní dopravy. Důraz na srozumitelnost, důvěru, klidný tón a rychlé pochopení služby.",
   },
   {
+    slug: "zaduchod-cz",
+    name: "ZaDůchod.cz",
+    text: "Web důchodových specialistů, který vysvětluje audit evidence z ČSSZ na reálném příkladu a kalkulačkami vede ke schůzce.",
+  },
+  {
+    slug: "uvernareko-cz",
+    name: "ÚvěrnaReko.cz",
+    text: "Web úvěrového specialisty, který přehledně vysvětluje financování bydlení, rekonstrukcí a bezúročné dotační úvěry.",
+  },
+  {
     slug: "hernicentro-cz",
     name: "HerniCentro.cz",
     text: "E-shop zaměřený na herní a sběratelský sortiment. Projekt navazuje na obsahové weby a řeší propojení návštěvnosti, důvěry a nákupní cesty.",
@@ -137,6 +147,94 @@ export const cases: DetailPage[] = [
         { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
         { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
         { label: "Tvorba e-shopů", href: "/sluzby/tvorba-eshopu" },
+      ],
+    },
+  },
+  {
+    slug: "zaduchod-cz",
+    title: "ZaDůchod.cz | Web pro důchodové specialisty",
+    description:
+      "Případová studie ZaDůchod.cz. Web pro důchodové specialisty z Písku, který srozumitelně vysvětluje audit z ČSSZ, pojištění a investice a vede k objednání schůzky.",
+    h1: "ZaDůchod.cz – složité téma důchodů řečené lidsky",
+    crumb: "ZaDůchod.cz",
+    lead: [
+      "ZaDůchod.cz je web pro tým specialistů z Písku, který klientům kontroluje důchodovou evidenci z ČSSZ a podle výsledku nastavuje životní pojištění a investice.",
+      "Důchody jsou téma, kterému většina lidí nerozumí a odkládá ho. Web proto staví na jednoduchém pořadí: nejdřív audit, potom výpočet, nakonec plán.",
+      "Místo obecných slibů ukazuje konkrétní případ před auditem a po něm. Návštěvník hned vidí, k čemu taková kontrola je.",
+    ],
+    blocks: [
+      { kind: "h2", text: "Co jsem řešil" },
+      {
+        kind: "ul",
+        items: [
+          "strukturu webu od prvního dojmu až po poptávku",
+          "texty, které odborné téma vysvětlují běžnou řečí",
+          "případovou studii s porovnáním před auditem a po něm",
+          "kalkulačku pojistné částky a investiční kalkulačku",
+          "představení týmu a recenze klientů z Googlu",
+          "poptávkový formulář a rychlý kontakt",
+          "responzivní podobu pro mobilní zařízení",
+        ],
+      },
+      { kind: "h2", text: "Co projekt ukazuje" },
+      {
+        kind: "p",
+        text: "ZaDůchod.cz ukazuje, jak převést složitou finanční službu do webu, ve kterém se člověk neztratí a ví, co má udělat jako další krok.",
+      },
+      {
+        kind: "p",
+        text: "Projekt spojuje obsah, důvěryhodnost a praktické nástroje, které návštěvníkovi pomůžou pochopit vlastní situaci ještě před schůzkou.",
+      },
+    ],
+    related: {
+      heading: "Související služby",
+      links: [
+        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
+        { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
+      ],
+    },
+  },
+  {
+    slug: "uvernareko-cz",
+    title: "ÚvěrnaReko.cz | Web pro financování bydlení a rekonstrukcí",
+    description:
+      "Případová studie ÚvěrnaReko.cz. Web pro specialistu na financování bydlení a rekonstrukcí s kalkulačkou bezúročného úvěru a jasnou cestou k poptávce.",
+    h1: "ÚvěrnaReko.cz – financování, ve kterém se dá vyznat",
+    crumb: "ÚvěrnaReko.cz",
+    lead: [
+      "ÚvěrnaReko.cz je web specialisty na financování bydlení, rekonstrukcí a energeticky úsporných renovací.",
+      "Nabídka míří na tři různé skupiny: jednotlivce, majitele rodinných domů a bytová družstva se SVJ. Každá na webu rychle najde svou cestu.",
+      "Důležitou částí je vysvětlení bezúročných úvěrů z programu Nová zelená úsporám. Podmínky jsou složité, web je proto rozkládá do krátkých a srozumitelných celků.",
+    ],
+    blocks: [
+      { kind: "h2", text: "Co jsem řešil" },
+      {
+        kind: "ul",
+        items: [
+          "rozdělení služeb podle toho, kdo financování řeší",
+          "srozumitelné vysvětlení bezúročných dotačních úvěrů",
+          "kalkulačku, která porovná vlastní peníze, úvěr, spoření a investici",
+          "postup spolupráce v pěti krocích",
+          "odpovědi na nejčastější dotazy",
+          "poptávkový formulář a rychlý kontakt",
+          "responzivní podobu pro mobilní zařízení",
+        ],
+      },
+      { kind: "h2", text: "Co projekt ukazuje" },
+      {
+        kind: "p",
+        text: "ÚvěrnaReko.cz ukazuje, jak dát složité nabídce řád. Návštěvník nemusí znát názvy produktů, stačí, že ví, co chce financovat.",
+      },
+      {
+        kind: "p",
+        text: "Projekt propojuje přehlednou strukturu, vysvětlující obsah a interaktivní výpočet, který pomáhá udělat si vlastní názor.",
+      },
+    ],
+    related: {
+      heading: "Související služby",
+      links: [
+        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
+        { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
       ],
     },
   },

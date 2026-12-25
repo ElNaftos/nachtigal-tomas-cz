@@ -234,4 +234,32 @@ export const projects: Project[] = [
     image: "/projects/safrankova-karolina.jpg",
     accentColor: "#70584C",
   },
+  {
+    number: "13",
+    name: "ZaDůchod.cz",
+    url: "zaduchod.cz",
+    href: "https://www.zaduchod.cz",
+    meta: "2026 · Finanční služby · Live",
+    tagline: "Nejdřív přesná čísla, pak správný plán.",
+    description:
+      "Web pro důchodové specialisty z Písku. Srozumitelně vysvětluje audit evidence z ČSSZ, ukazuje ho na reálném příkladu a kalkulačkami vede návštěvníka až ke schůzce.",
+    stats: [],
+    tags: ["Next.js", "UX/UI", "Kalkulačky", "Obsah"],
+    image: "/projects/zaduchod.cz.jpg",
+    accentColor: "#86B82E",
+  },
+  {
+    number: "14",
+    name: "ÚvěrnaReko.cz",
+    url: "uvernareko.cz",
+    href: "https://www.uvernareko.cz",
+    meta: "2026 · Financování bydlení · Live",
+    tagline: "Chytré financování bydlení a rekonstrukcí.",
+    description:
+      "Web pro úvěrového specialistu. Rozděluje nabídku pro jednotlivce, rodinné domy a SVJ, vysvětluje bezúročné dotační úvěry a kalkulačkou ukazuje, kdy se vyplatí.",
+    stats: [],
+    tags: ["Web na míru", "UX/UI", "Kalkulačka", "Obsah"],
+    image: "/projects/uvernareko.cz.jpg",
+    accentColor: "#176B55",
+  },
 ];
