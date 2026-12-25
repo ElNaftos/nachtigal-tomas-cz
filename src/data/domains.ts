@@ -17,14 +17,6 @@ export const domains: Domain[] = [
   },
   {
     idx: "A / 02",
-    name: "zasoby.cz",
-    description:
-      "Slovníková doména. Logistika, sklady, e-commerce, prepper komunita.",
-    subject: "Zájem o doménu zásoby.cz",
-    project: "interní obchodní nástroj",
-  },
-  {
-    idx: "A / 03",
     name: "osoby.cz",
     description:
       "Jedinečné slovo. HR platforma, CRM, public records, networking.",
@@ -32,7 +24,7 @@ export const domains: Domain[] = [
     project: "rodokmeny na zakázku",
   },
   {
-    idx: "A / 04",
+    idx: "A / 03",
     name: "volnost.cz",
     description:
       "Konceptuální. Cestování, lifestyle, finanční nezávislost, nábor.",
@@ -40,7 +32,7 @@ export const domains: Domain[] = [
     project: "hledání práce podle CV",
   },
   {
-    idx: "A / 05",
+    idx: "A / 04",
     name: "spravedlnost.cz",
     description:
       "Silná hodnotová doména. Právní služby, žurnalistika, advokacie.",
@@ -48,14 +40,14 @@ export const domains: Domain[] = [
     project: "data o fungování úřadů",
   },
   {
-    idx: "A / 06",
+    idx: "A / 05",
     name: "ornitolog.cz",
     description:
       "Niche, ale silná. Komunita pozorovatelů ptáků, e-shop s vybavením, blog.",
     subject: "Zájem o doménu ornitolog.cz",
   },
   {
-    idx: "A / 07",
+    idx: "A / 06",
     name: "deepstack.cz",
     description: "Tech / dev brand. Poker, AI infrastruktura, full-stack agentura.",
     subject: "Zájem o doménu deepstack.cz",
