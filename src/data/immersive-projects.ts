@@ -24,6 +24,8 @@ const projectOrder = [
   "bladers-cz",
   "spravedlnost-cz",
   "volnost-cz",
+  "osoby-cz",
+  "archa",
   "safrankova-karolina-cz",
 ] as const;
 
@@ -158,6 +160,34 @@ const projectCatalog: Omit<Project, "number">[] = [
     image: "/projects/volnost.cz.webp",
     accent: "#b4e66e",
     tags: ["Pracovní portál", "AI matching", "Agregace dat", "UX"],
+  },
+  {
+    slug: "osoby-cz",
+    name: "Osoby.cz",
+    url: "osoby.cz",
+    href: "https://osoby.cz",
+    eyebrow: "Genealogie · 2026",
+    tagline: "Rodokmeny na zakázku z matrik a archivů.",
+    description:
+      "Vlastní služba, která vyrostla z pátrání po mé rodině. Hotový rodokmen si návštěvník předem vyzkouší na interaktivní ukázce s vějířem předků, mapou, časovou osou a rodinným albem.",
+    image: "/projects/osoby.cz.jpg",
+    accent: "#e4583a",
+    tags: ["Vlastní služba", "Genealogie", "AI", "UX/UI"],
+    wideImage: true,
+  },
+  {
+    slug: "archa",
+    name: "Archa",
+    url: "elnaftos.github.io/archa",
+    href: "https://elnaftos.github.io/archa/",
+    eyebrow: "Open source · 2026",
+    tagline: "Co dělat v nouzi. I bez internetu.",
+    description:
+      "Krizový portál pro výpadek proudu, sítě nebo horší situace. Uložíte si ho, dokud internet jede, a potom vás provede krok za krokem i bez něj.",
+    image: "/projects/archa.jpg",
+    accent: "#2f7a5f",
+    tags: ["Open source", "PWA", "Offline", "Mapy"],
+    wideImage: true,
   },
   {
     slug: "safrankova-karolina-cz",

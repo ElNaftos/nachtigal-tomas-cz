@@ -28,7 +28,15 @@ export function DomainOffer() {
               href={`mailto:${EMAIL}?subject=${encodeURIComponent(domain.subject)}`}
               key={domain.name}
             >
-              <strong>{domain.name}</strong>
+              <div>
+                <strong>{domain.name}</strong>
+                {domain.project ? (
+                  <small className="domain-offer__project">
+                    <b>Aktivní projekt: {domain.project}</b>
+                    Na prodej s projektem i bez něj
+                  </small>
+                ) : null}
+              </div>
               <p>
                 {domain.description}
                 {domain.aliases ? (

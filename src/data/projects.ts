@@ -186,6 +186,42 @@ export const projects: Project[] = [
   },
   {
     number: "10",
+    name: "Osoby.cz",
+    url: "osoby.cz",
+    href: "https://osoby.cz",
+    meta: "2026 · Genealogie · Live",
+    tagline: "Rodokmeny na zakázku z matrik a archivů.",
+    description:
+      "Vlastní služba, která vyrostla z pátrání po mé rodině. Hotový rodokmen si návštěvník předem vyzkouší na interaktivní ukázce s vějířem předků, mapou, časovou osou a rodinným albem. Součástí je i Fotodetektiv, který s pomocí AI hledá stopy na starých fotografiích. Vše česky i anglicky.",
+    stats: [
+      { value: "156", label: "osob" },
+      { value: "11", label: "generací" },
+      { value: "1612", label: "první zápis" },
+    ],
+    tags: ["Vlastní služba", "Genealogie", "AI", "UX/UI"],
+    image: "/projects/osoby.cz.jpg",
+    accentColor: "#E4583A",
+  },
+  {
+    number: "11",
+    name: "Archa",
+    url: "elnaftos.github.io/archa",
+    href: "https://elnaftos.github.io/archa/",
+    meta: "2026 · Open source · Live",
+    tagline: "Co dělat v nouzi. I bez internetu.",
+    description:
+      "Krizový portál pro výpadek proudu, sítě nebo horší situace. Uloží se do telefonu či počítače, dokud internet jede, a potom funguje i bez něj. Uvnitř jsou krizové plány, frekvence rádia podle obce, mapa Česka bez signálu, návody na opravy a vybrané články z Wikipedie. Zdarma, bez přihlášení a s otevřeným kódem.",
+    stats: [
+      { value: "32", label: "plánů" },
+      { value: "17", label: "návodů" },
+      { value: "150 MB", label: "offline" },
+    ],
+    tags: ["Open source", "PWA", "Offline", "Mapy"],
+    image: "/projects/archa.jpg",
+    accentColor: "#2F7A5F",
+  },
+  {
+    number: "12",
     name: "Karolína Šafránková",
     url: "safrankova-karolina.cz",
     href: "https://www.safrankova-karolina.cz/",

@@ -59,6 +59,16 @@ export const caseCards: CaseCard[] = [
     text: "Personalizovaný pracovní portál, který spojuje nabídky z více zdrojů a hledá vhodné pozice podle zkušeností popsaných běžným jazykem.",
   },
   {
+    slug: "osoby-cz",
+    name: "Osoby.cz",
+    text: "Vlastní služba, která sestavuje rodokmeny z matrik a archivů a předává je jako interaktivní rodinný web.",
+  },
+  {
+    slug: "archa",
+    name: "Archa",
+    text: "Krizový portál s otevřeným kódem, který vede člověka krok za krokem a funguje i bez internetu.",
+  },
+  {
     slug: "safrankova-karolina-cz",
     name: "Karolína Šafránková",
     text: "Osobní portfolio pro českou herečku, fotomodelku a dabérku, které propojuje role, divadlo, fotografie, dabing a profesní informace.",
@@ -574,6 +584,99 @@ export const cases: DetailPage[] = [
       {
         kind: "p",
         text: "Projekt propojuje datovou agregaci, personalizaci, vyhledávání a produktový design. Místo dalšího katalogu pracovních pozic vzniká nástroj, který vychází z toho, co člověk opravdu umí a jak chce pracovat.",
+      },
+    ],
+    related: {
+      heading: "Související služby",
+      links: [
+        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
+        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
+        { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
+      ],
+    },
+  },
+  {
+    slug: "osoby-cz",
+    title: "Osoby.cz | Rodokmeny na zakázku z matrik a archivů",
+    description:
+      "Případová studie Osoby.cz. Vlastní služba, která sestavuje rodokmeny z archivních záznamů a ukazuje je jako interaktivní web s vějířem předků, mapou a časovou osou.",
+    h1: "Osoby.cz – rodokmen, který se dá procházet",
+    crumb: "Osoby.cz",
+    lead: [
+      "Osoby.cz je moje vlastní služba. Sestavuji na ní rodokmeny z archivních záznamů a předávám je v podobě, kterou si rodina může opravdu projít.",
+      "Vyrostla z pátrání po mé rodině. Dohledal jsem 156 osob v jedenácti generacích, první zápis je z roku 1612 a cesta vedla až do Chicaga.",
+      "Kdo o rodokmenu teprve přemýšlí, nemusí si nic představovat. Na webu si projde ukázkový rodokmen smyšlené rodiny Novákových se vším, co k němu patří.",
+    ],
+    blocks: [
+      { kind: "h2", text: "Co jsem řešil" },
+      {
+        kind: "ul",
+        items: [
+          "koncept služby, texty a vizuální identitu",
+          "úvod, který návštěvníka provede časem na rodinných fotografiích",
+          "interaktivní ukázku s vějířem předků a stromem",
+          "mapu, časovou osu, rodinné album a přepisy dokumentů",
+          "Fotodetektiva, který s pomocí AI hledá stopy na starých fotografiích",
+          "srozumitelný ceník a cestu k nezávazné konzultaci",
+          "českou a anglickou verzi",
+          "responzivní podobu pro mobilní zařízení",
+        ],
+      },
+      { kind: "h2", text: "Co projekt ukazuje" },
+      {
+        kind: "p",
+        text: "Osoby.cz ukazuje, jak ze složitého tématu udělat službu, které člověk rozumí během chvilky. Místo popisu výsledku si ho rovnou vyzkouší.",
+      },
+      {
+        kind: "p",
+        text: "Projekt spojuje vlastní řemeslo, práci s historickými daty a produktový design od prvního nápadu až po poptávku.",
+      },
+    ],
+    related: {
+      heading: "Související služby",
+      links: [
+        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
+        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
+        { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
+      ],
+    },
+  },
+  {
+    slug: "archa",
+    title: "Archa | Krizový portál, který funguje bez internetu",
+    description:
+      "Případová studie projektu Archa. Český krizový portál s otevřeným kódem: plány krok za krokem, rádio, mapa a návody dostupné i bez internetu.",
+    h1: "Archa – co dělat v nouzi, i když nejde internet",
+    crumb: "Archa",
+    lead: [
+      "Archa je český krizový portál pro výpadek proudu, sítě nebo horší situace. Uložíte si ji do telefonu či počítače, dokud internet jede, a potom ji otevřete i bez něj.",
+      "Na úvodu je jediná otázka: Co se děje? Osm velkých tlačítek pak vede člověka krok za krokem, česky a na přání i nahlas.",
+      "Je zdarma, bez přihlášení a s otevřeným kódem. Rodinné kontakty zůstávají jen v prohlížeči a nikam se neposílají.",
+    ],
+    blocks: [
+      { kind: "h2", text: "Co jsem řešil" },
+      {
+        kind: "ul",
+        items: [
+          "ovládání, které zvládne i člověk ve stresu",
+          "32 krizových plánů rozdělených do jednoduchých kroků",
+          "uložení celého portálu do zařízení, asi 150 MB",
+          "čtení nahlas v češtině bez připojení",
+          "frekvence rádia podle obce",
+          "mapu Česka, která funguje bez signálu",
+          "17 návodů na opravy a vybrané články z Wikipedie",
+          "větší písmo, tmavý režim a verzi pro tisk",
+          "rozšířenou verzi do počítače s celou českou Wikipedií",
+        ],
+      },
+      { kind: "h2", text: "Co projekt ukazuje" },
+      {
+        kind: "p",
+        text: "Archa ukazuje, že web nemusí skončit ve chvíli, kdy vypadne připojení. Velké množství informací drží pohromadě tak, aby se v nich člověk neztratil, když na tom opravdu záleží.",
+      },
+      {
+        kind: "p",
+        text: "Nenahrazuje záchranáře, lékaře ani pokyny úřadů. Zdravotní rady vycházejí z veřejných zdrojů uvedených u každého návodu.",
       },
     ],
     related: {

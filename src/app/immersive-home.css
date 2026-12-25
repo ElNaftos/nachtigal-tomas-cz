@@ -914,6 +914,27 @@
   font-weight: 650;
 }
 
+.immersive-home .domain-offer__project {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--ink-soft);
+  font-size: var(--type-small);
+  line-height: 1.45;
+}
+
+.immersive-home .domain-offer__project b {
+  display: block;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.immersive-home .domain-offer__list a:hover .domain-offer__project,
+.immersive-home .domain-offer__list a:hover .domain-offer__project b,
+.immersive-home .domain-offer__list a:focus-visible .domain-offer__project,
+.immersive-home .domain-offer__list a:focus-visible .domain-offer__project b {
+  color: #aab1ac;
+}
+
 .immersive-home .domain-offer__list a:hover,
 .immersive-home .domain-offer__list a:focus-visible {
   padding-inline: 0.75rem;

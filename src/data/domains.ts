@@ -4,6 +4,8 @@ export type Domain = {
   description: string;
   aliases?: string[];
   subject: string;
+  /** Co na doméně právě běží. Vyplněno = na prodej s projektem i bez něj. */
+  project?: string;
 };
 
 export const domains: Domain[] = [
@@ -17,24 +19,27 @@ export const domains: Domain[] = [
   },
   {
     idx: "A / 02",
-    name: "zasoby.cz",
-    description:
-      "Pro logistiku, sklady, zásobování, e-commerce nebo krizové zásoby.",
-    subject: "Zájem o doménu zásoby.cz",
-  },
-  {
-    idx: "A / 03",
     name: "osoby.cz",
     description:
       "Pro HR, CRM, networking, profily nebo veřejné databáze.",
     subject: "Zájem o doménu osoby.cz",
+    project: "rodokmeny na zakázku",
   },
   {
-    idx: "A / 04",
+    idx: "A / 03",
     name: "volnost.cz",
     description:
       "Pro cestování, lifestyle, flexibilní práci nebo finanční nezávislost.",
     subject: "Zájem o doménu volnost.cz",
+    project: "hledání práce podle zkušeností",
+  },
+  {
+    idx: "A / 04",
+    name: "spravedlnost.cz",
+    description:
+      "Pro právní služby, advokacii, žurnalistiku nebo občanské projekty.",
+    subject: "Zájem o doménu spravedlnost.cz",
+    project: "data o fungování úřadů",
   },
   {
     idx: "A / 05",

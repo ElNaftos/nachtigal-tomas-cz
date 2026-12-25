@@ -35,10 +35,14 @@ export const portfolioChatContext = JSON.stringify(
         tags,
       }),
     ),
-    domains: domains.map(({ name, aliases, description }) => ({
+    domains: domains.map(({ name, aliases, description, project }) => ({
       name,
       aliases,
       description,
+      activeProject: project,
+      saleOptions: project
+        ? "Na prodej s aktivním projektem i bez něj."
+        : undefined,
     })),
   },
   null,
