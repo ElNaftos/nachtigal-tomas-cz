@@ -1,16 +1,13 @@
 /** Hlavička rozcestníku (label + serif H1 + úvodní odstavce). */
 export function IndexHeader({
-  label,
   h1,
   lead,
 }: {
-  label: string;
   h1: string;
   lead: readonly string[];
 }) {
   return (
     <header className="mb-14">
-      <p className="label mb-6">{label}</p>
       <h1 className="font-serif text-[clamp(44px,7vw,84px)] leading-[1.02] tracking-[-0.03em] text-[var(--ink)] m-0">
         {h1}
       </h1>

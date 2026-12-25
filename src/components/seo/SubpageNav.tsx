@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { MobileMenu } from "@/components/MobileMenu";
 
 /**
  * Decentní horní lišta pro podstránky SEO/GEO vrstvy.
@@ -6,25 +7,48 @@ import Link from "next/link";
  */
 export function SubpageNav() {
   return (
-    <header className="border-b border-[var(--rule-soft)]">
-      <nav className="max-w-[1280px] mx-auto px-[clamp(24px,5vw,96px)] h-16 flex items-center justify-between gap-4">
+    <header className="sticky top-0 z-40 border-b border-[var(--rule-soft)] bg-[color-mix(in_srgb,var(--bg)_94%,transparent)] backdrop-blur-md">
+      <nav className="max-w-[1280px] mx-auto px-[clamp(24px,5vw,96px)] min-h-20 py-3 flex items-center justify-between gap-5">
         <Link
           href="/"
-          className="font-serif text-[20px] tracking-[-0.01em] text-[var(--ink)] hover:text-[var(--cream)] transition-colors"
+          className="flex items-center gap-3 font-sans text-[12px] font-bold leading-none uppercase text-[var(--ink)]"
         >
-          Tomáš <span className="italic text-[var(--cream)]">Nachtigal</span>
+          <span className="grid size-10 place-items-center rounded-full bg-[var(--cream)] text-white">
+            TN
+          </span>
+          <span className="max-sm:hidden">
+            Tomáš
+            <br />
+            Nachtigal
+          </span>
         </Link>
-        <div className="flex items-center gap-x-6 gap-y-2 font-mono text-[11px] tracking-[0.16em] uppercase text-[var(--ink-dim)]">
-          <Link href="/#projekty" className="hover:text-[var(--cream)] transition-colors">
+        <div className="flex items-center gap-x-[clamp(12px,2vw,28px)] gap-y-2 font-mono text-[11px] tracking-[0.05em] uppercase text-[var(--ink-dim)] max-md:hidden">
+          <Link href="/#projekty" className="hover:text-[var(--cream)] transition-colors max-sm:hidden">
             Projekty
           </Link>
-          <Link href="/#o-mne" className="hover:text-[var(--cream)] transition-colors max-sm:hidden">
-            O mně
+          <Link href="/sluzby" className="hover:text-[var(--cream)] transition-colors">
+            Služby
           </Link>
-          <Link href="/#kontakt" className="hover:text-[var(--cream)] transition-colors">
-            Kontakt
+          <Link href="/znalosti" className="hover:text-[var(--cream)] transition-colors max-md:hidden">
+            Znalosti
+          </Link>
+          <Link
+            href="/cv"
+            className="rounded-full border border-[var(--ink)] px-4 py-2 text-[var(--ink)] transition-colors hover:border-[var(--cream)] hover:bg-[var(--cream)] hover:text-white"
+          >
+            CV
           </Link>
         </div>
+        <MobileMenu
+          items={[
+            { label: "Úvod", href: "/#uvod" },
+            { label: "Postup", href: "/#postup" },
+            { label: "Projekty", href: "/#projekty" },
+            { label: "Služby", href: "/sluzby" },
+            { label: "Znalosti", href: "/znalosti" },
+            { label: "Profesní CV", href: "/cv" },
+          ]}
+        />
       </nav>
     </header>
   );

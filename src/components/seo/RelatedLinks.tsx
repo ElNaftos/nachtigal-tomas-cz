@@ -20,9 +20,6 @@ export function RelatedLinks({
               className="group inline-flex items-center gap-2 rounded-full border border-[var(--rule)] px-4 py-2 font-mono text-[12px] tracking-[0.06em] text-[var(--ink-dim)] transition-colors hover:border-[var(--cream)] hover:text-[var(--cream)]"
             >
               {l.label}
-              <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
-                →
-              </span>
             </Link>
           </li>
         ))}

@@ -4,9 +4,8 @@ import { motion } from "framer-motion";
 import { domains } from "@/data/domains";
 import { AnimatedText } from "./AnimatedText";
 import { FadeIn } from "./FadeIn";
-import { SectionLabel } from "./SectionLabel";
 
-const EMAIL = "nachtigal.tom@proton.me";
+const EMAIL = "spoluprace@nachtigal-tomas.cz";
 
 const itemVariants = {
   hidden: { opacity: 0, x: -8 },
@@ -20,7 +19,6 @@ export function Domains() {
         <FadeIn>
           <div className="grid grid-cols-1 md:grid-cols-[35fr_55fr] gap-12 md:gap-24 items-end mb-20">
             <div>
-              <SectionLabel className="mb-7">Vedlejší aktiva / 05</SectionLabel>
               <h2 className="font-serif text-[clamp(40px,4.4vw,64px)] leading-none tracking-[-0.02em] m-0">
                 <AnimatedText text="České domény " trigger="view" />
                 <span className="it">
@@ -55,19 +53,16 @@ export function Domains() {
                 key={domain.name}
                 href={mailto}
                 variants={itemVariants}
-                className="group grid grid-cols-[60px_1fr_auto] md:grid-cols-[80px_1fr_1.2fr_auto] gap-4 md:gap-8 items-baseline py-7 border-b border-[var(--rule-soft)] cursor-pointer transition-[padding] duration-300 hover:pl-3"
+                className="group grid grid-cols-[1fr_auto] md:grid-cols-[1fr_1.2fr_auto] gap-4 md:gap-8 items-baseline py-7 border-b border-[var(--rule-soft)] cursor-pointer transition-[padding] duration-300 hover:pl-3"
               >
-                <span className="font-mono text-[11px] text-[var(--ink-mute)] tracking-[0.14em]">
-                  {domain.idx}
-                </span>
                 <span className="font-serif text-[20px] md:text-[24px] text-[var(--ink)] tracking-[-0.01em] group-hover:text-[var(--cream)] transition-colors duration-300">
                   {domain.name}
                 </span>
                 <span className="hidden md:block font-sans text-[14px] font-light leading-[1.5] text-[var(--ink-dim)]">
                   {domain.description}
                 </span>
-                <span className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.14em] uppercase text-[var(--ink-dim)] group-hover:text-[var(--cream)] group-hover:gap-3.5 transition-all duration-300 whitespace-nowrap col-start-2 md:col-auto">
-                  Mám zájem <span aria-hidden>→</span>
+                <span className="inline-flex items-center gap-2 font-mono text-[11px] tracking-[0.14em] uppercase text-[var(--ink-dim)] group-hover:text-[var(--cream)] transition-colors duration-300 whitespace-nowrap col-start-2 md:col-auto">
+                  Mám zájem
                 </span>
               </motion.a>
             );

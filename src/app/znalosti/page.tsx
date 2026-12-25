@@ -41,7 +41,7 @@ export default function ZnalostiPage() {
       ]}
     >
       <JsonLd data={itemListLd} />
-      <IndexHeader label="Znalosti / 01" h1={knowledgeIndex.h1} lead={knowledgeIndex.lead} />
+      <IndexHeader h1={knowledgeIndex.h1} lead={knowledgeIndex.lead} />
       <CardList
         cards={knowledgeCards.map((c) => ({
           href: `/znalosti/${c.slug}`,

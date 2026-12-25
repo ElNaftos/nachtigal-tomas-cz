@@ -27,17 +27,6 @@ export function Hero() {
             Tvorba webů · Systémy na míru · Data
           </motion.div>
 
-          {/* Row 1 — Col 2: Idx / 01 marker */}
-          <motion.span
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.4, duration: 1, ease: SMOOTH }}
-            className="meta hidden md:block md:row-start-1 md:col-start-2 md:pl-6 mb-14"
-            aria-hidden
-          >
-            Idx / 01
-          </motion.span>
-
           {/* Row 2 — Col 1: h1 */}
           <h1 className="font-serif text-[clamp(72px,11vw,168px)] leading-[0.92] tracking-[-0.025em] m-0 text-[var(--ink)] md:row-start-2 md:col-start-1">
             <AnimatedText text="Tomáš" />
@@ -110,8 +99,8 @@ export function Hero() {
             className="font-sans text-[19px] leading-[1.5] font-light text-[var(--ink)] max-w-[540px] mb-14 md:row-start-4 md:col-start-1"
             style={{ textWrap: "pretty" } as React.CSSProperties}
           >
-            Navrhuji a stavím weby, e-shopy a datové nástroje pro firmy,
-            které potřebují funkční digitální produkt, ne jen hezkou stránku.
+            Navrhuji a stavím weby, e-shopy a datové nástroje pro firmy, které
+            potřebují funkční digitální produkt, ne jen hezkou stránku.
           </motion.p>
 
           {/* Row 4 — Col 2: Primární CTA "Chci konzultaci" — v úrovni s odstavcem */}
@@ -127,17 +116,11 @@ export function Hero() {
               Chci konzultaci
               <span
                 aria-hidden
-                className="font-sans text-[0.55em] transition-transform duration-300 group-hover:translate-x-1.5"
-              >
-                →
-              </span>
-              <span
-                aria-hidden
                 className="absolute bottom-0 left-0 right-0 h-px bg-[var(--rule)] group-hover:bg-[var(--cream)] transition-colors duration-300"
               />
             </span>
             <span className="block mt-3 font-mono text-[10px] tracking-[0.22em] uppercase text-[var(--ink-mute)] group-hover:text-[var(--ink-dim)] transition-colors duration-300">
-              ··· zdarma & nezávazně
+              ··· zdarma &amp; nezávazně
             </span>
           </motion.a>
 
@@ -161,12 +144,6 @@ export function Hero() {
             className="group hidden md:inline-flex items-center gap-2.5 font-mono text-[11px] tracking-[0.18em] uppercase text-[var(--ink-dim)] hover:text-[var(--cream)] pb-2 border-b border-[var(--rule-soft)] hover:border-[var(--cream)] transition-colors duration-300 md:row-start-5 md:col-start-2 md:pl-6 justify-self-center self-center"
           >
             Prohlédnout projekty
-            <span
-              aria-hidden
-              className="inline-block transition-transform duration-300 group-hover:translate-y-0.5"
-            >
-              ↓
-            </span>
           </motion.a>
 
           {/* MOBILNÍ CTAs — viditelné jen na mobilu, pod popiskem */}
@@ -180,17 +157,11 @@ export function Hero() {
                 Chci konzultaci
                 <span
                   aria-hidden
-                  className="font-sans text-[0.55em] transition-transform duration-300 group-hover:translate-x-1.5"
-                >
-                  →
-                </span>
-                <span
-                  aria-hidden
                   className="absolute bottom-0 left-0 right-0 h-px bg-[var(--rule)] group-hover:bg-[var(--cream)] transition-colors duration-300"
                 />
               </span>
               <span className="block mt-3 font-mono text-[10px] tracking-[0.22em] uppercase text-[var(--ink-mute)] group-hover:text-[var(--ink-dim)] transition-colors duration-300">
-                ··· zdarma & nezávazně
+                ··· zdarma &amp; nezávazně
               </span>
             </a>
 
@@ -200,12 +171,6 @@ export function Hero() {
               className="group self-center inline-flex items-center gap-2.5 font-mono text-[11px] tracking-[0.18em] uppercase text-[var(--ink-dim)] hover:text-[var(--cream)] pb-2 border-b border-[var(--rule-soft)] hover:border-[var(--cream)] transition-colors duration-300"
             >
               Prohlédnout projekty
-              <span
-                aria-hidden
-                className="inline-block transition-transform duration-300 group-hover:translate-y-0.5"
-              >
-                ↓
-              </span>
             </a>
           </div>
 

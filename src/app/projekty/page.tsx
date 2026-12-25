@@ -41,7 +41,7 @@ export default function ProjektyPage() {
       ]}
     >
       <JsonLd data={itemListLd} />
-      <IndexHeader label="Projekty / 01" h1={projectsIndex.h1} lead={projectsIndex.lead} />
+      <IndexHeader h1={projectsIndex.h1} lead={projectsIndex.lead} />
       <CardList
         cards={caseCards.map((c) => ({
           href: `/projekty/${c.slug}`,

@@ -11,7 +11,7 @@ export type LinkCard = {
 /** Mřížka klikatelných karet pro rozcestníky /sluzby, /projekty, /znalosti. */
 export function CardList({ cards }: { cards: LinkCard[] }) {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[var(--rule-soft)] border border-[var(--rule-soft)] rounded-[6px] overflow-hidden">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[var(--rule-soft)] border border-[var(--rule-soft)] overflow-hidden">
       {cards.map((c) => (
         <Link
           key={c.href}
@@ -29,9 +29,6 @@ export function CardList({ cards }: { cards: LinkCard[] }) {
           </p>
           <span className="mt-6 inline-flex items-center gap-2 font-mono text-[12px] tracking-[0.12em] uppercase text-[var(--cream)]">
             {c.cta ?? "Více"}
-            <span aria-hidden className="transition-transform group-hover:translate-x-1">
-              →
-            </span>
           </span>
         </Link>
       ))}

@@ -44,7 +44,7 @@ export default function SluzbyPage() {
     >
       <JsonLd data={itemListLd} />
 
-      <IndexHeader label="Služby / 01" h1={servicesIndex.h1} lead={servicesIndex.lead} />
+      <IndexHeader h1={servicesIndex.h1} lead={servicesIndex.lead} />
 
       <div className="max-w-[680px] mb-14">
         <p className="font-sans text-[18px] leading-[1.6] font-light text-[var(--ink-dim)] mb-5">

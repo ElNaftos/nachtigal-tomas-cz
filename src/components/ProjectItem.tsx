@@ -30,44 +30,6 @@ export function ProjectItem({ project, index }: Props) {
         compact ? "mb-20 md:mb-24 -mt-8 md:-mt-16" : "mb-32 md:mb-40"
       } last:mb-0`}
     >
-      {/* Huge italic background number — render jako SVG, aby Lighthouse
-          neflagoval kontrast u čistě dekorativního prvku (aria-hidden text
-          uvnitř <div> stejně axe-core kontroluje). */}
-      {!compact && (
-        <svg
-          aria-hidden="true"
-          role="presentation"
-          focusable="false"
-          className="hidden md:block absolute pointer-events-none select-none z-0"
-          style={{
-            width: "clamp(160px, 22vw, 280px)",
-            height: "clamp(120px, 16vw, 200px)",
-            opacity: 0.06,
-            ...(isLeft
-              ? { right: "56%", top: "-40px" }
-              : { left: "56%", top: "-40px" }),
-          }}
-          viewBox="0 0 200 160"
-          preserveAspectRatio="xMidYMid meet"
-        >
-          <text
-            x="50%"
-            y="82%"
-            textAnchor="middle"
-            fill="var(--ink)"
-            style={{
-              fontFamily: "var(--font-instrument-serif), serif",
-              fontStyle: "italic",
-              fontWeight: 400,
-              fontSize: "180px",
-              letterSpacing: "-0.04em",
-            }}
-          >
-            {project.number}
-          </text>
-        </svg>
-      )}
-
       {/* Timeline node */}
       <motion.div
         aria-hidden
@@ -171,7 +133,7 @@ export function ProjectItem({ project, index }: Props) {
               rel="noopener noreferrer"
               className="visit-cta"
             >
-              Navštívit <span aria-hidden>→</span>
+              Navštívit
             </a>
           </div>
         </div>

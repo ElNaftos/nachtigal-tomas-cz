@@ -3,9 +3,8 @@
 import { motion } from "framer-motion";
 import { AnimatedText } from "./AnimatedText";
 import { FadeIn } from "./FadeIn";
-import { SectionLabel } from "./SectionLabel";
 
-const EMAIL = "nachtigal.tom@proton.me";
+const EMAIL = "spoluprace@nachtigal-tomas.cz";
 const SMOOTH = [0.16, 1, 0.3, 1] as [number, number, number, number];
 
 export function Contact() {
@@ -13,9 +12,6 @@ export function Contact() {
     <section id="kontakt" className="py-[200px] max-md:py-32 text-center scroll-mt-20">
       <div className="max-w-[1280px] mx-auto px-[clamp(24px,5vw,96px)]">
         <FadeIn>
-          <SectionLabel className="mb-8 flex justify-center">
-            Kontakt / 06
-          </SectionLabel>
           <h2 className="font-serif text-[clamp(48px,6vw,96px)] leading-none tracking-[-0.025em] m-0 mb-8">
             <AnimatedText text="Pojďme " trigger="view" />
             <span className="it">

@@ -100,7 +100,7 @@ export function TechStack() {
         className="mt-6 font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--ink-mute)] hover:text-[var(--ink)] transition-colors cursor-pointer"
         aria-expanded={expanded}
       >
-        {expanded ? "Skrýt ×" : "Zobrazit celý stack →"}
+        {expanded ? "Skrýt ×" : "Zobrazit celý stack"}
       </button>
 
       {/* Expanded: 4 bloky */}

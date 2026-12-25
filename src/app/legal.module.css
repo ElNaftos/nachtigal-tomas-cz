@@ -1,0 +1,151 @@
+.page {
+  --legal-paper: #ecefeb;
+  --legal-ink: #171a18;
+  --legal-soft: #59635e;
+  --legal-accent: #b84a36;
+  min-height: 100svh;
+  padding: clamp(1rem, 3vw, 3.25rem);
+  background: var(--legal-paper);
+  color: var(--legal-ink);
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid currentColor;
+  padding-top: 0.7rem;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.topbar a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 0.36fr 1fr;
+  gap: clamp(2rem, 6vw, 7rem);
+  padding: clamp(5rem, 11vw, 10rem) 0 clamp(4rem, 8vw, 7rem);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--legal-accent);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  max-width: 11ch;
+  margin: 0;
+  font-size: clamp(3.4rem, 8vw, 8.5rem);
+  font-weight: 560;
+  line-height: 0.88;
+  letter-spacing: -0.07em;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 0.36fr minmax(0, 48rem);
+  gap: clamp(2rem, 6vw, 7rem);
+  border-top: 1px solid currentColor;
+  padding: clamp(3rem, 6vw, 6rem) 0;
+}
+
+.meta {
+  color: var(--legal-soft);
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.75rem;
+  line-height: 1.55;
+}
+
+.meta p {
+  margin: 0 0 1.5rem;
+}
+
+.article section + section {
+  margin-top: 3.5rem;
+}
+
+.article h2 {
+  margin: 0 0 1.2rem;
+  font-size: clamp(1.7rem, 3vw, 2.65rem);
+  font-weight: 560;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.article h3 {
+  margin: 2rem 0 0.65rem;
+  font-size: 1.08rem;
+  font-weight: 650;
+}
+
+.article p,
+.article li {
+  color: var(--legal-soft);
+  line-height: 1.65;
+}
+
+.article a {
+  color: var(--legal-accent);
+}
+
+.article ul {
+  padding-left: 1.2rem;
+}
+
+.cookieTable {
+  width: 100%;
+  margin-top: 1.5rem;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.cookieTable th,
+.cookieTable td {
+  padding: 0.9rem 0.5rem;
+  border-top: 1px solid rgba(23, 26, 24, 0.25);
+  text-align: left;
+  vertical-align: top;
+}
+
+.cookieTable th {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.settingsButton {
+  margin-top: 1.5rem;
+}
+
+.settingsButton button {
+  border: 1px solid var(--legal-accent);
+  padding: 0.85rem 1rem;
+  background: var(--legal-accent);
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+}
+
+@media (max-width: 760px) {
+  .hero,
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    gap: 1.5rem;
+  }
+
+  .cookieTable {
+    display: block;
+    overflow-x: auto;
+  }
+}

@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { PageShell } from "@/components/seo/PageShell";
 import { DetailView } from "@/components/seo/DetailView";
 import { cases } from "@/data/seo/cases";
+import { getProject } from "@/data/immersive-projects";
 
 const SITE_URL = "https://nachtigal-tomas.cz";
 
@@ -46,6 +47,7 @@ export default async function ProjectDetailPage({
   const { slug } = await params;
   const study = getCase(slug);
   if (!study) notFound();
+  const project = getProject(study.slug);
 
   const url = `${SITE_URL}/projekty/${study.slug}`;
   const creativeWorkLd = {
@@ -70,7 +72,29 @@ export default async function ProjectDetailPage({
         { label: study.crumb, href: `/projekty/${study.slug}` },
       ]}
     >
-      <DetailView page={study} label="Případová studie" jsonLd={creativeWorkLd} />
+      <DetailView
+        page={study}
+        label="Případová studie"
+        jsonLd={creativeWorkLd}
+        compactTitle
+        heroImage={
+          project
+            ? {
+                src: project.image,
+                alt: `Náhled projektu ${project.name}`,
+              }
+            : undefined
+        }
+        externalCta={
+          project
+            ? {
+                href: project.href,
+                label: `Navštívit ${project.name}`,
+                url: project.url,
+              }
+            : undefined
+        }
+      />
     </PageShell>
   );
 }

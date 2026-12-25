@@ -1,4 +1,4 @@
-const EMAIL = "nachtigal.tom@proton.me";
+const EMAIL = "spoluprace@nachtigal-tomas.cz";
 
 /**
  * Závěrečný CTA blok detailní stránky — text ze zadání + odkaz na e-mail/telefon.
@@ -21,12 +21,6 @@ export function ContactCta({ text }: { text?: string }) {
           className="group inline-flex items-baseline gap-2.5 font-serif text-[clamp(22px,2.6vw,32px)] tracking-[-0.01em] text-[var(--ink)] transition-colors hover:text-[var(--cream)]"
         >
           {EMAIL}
-          <span
-            aria-hidden
-            className="font-sans text-[0.5em] transition-transform duration-300 group-hover:translate-x-1"
-          >
-            →
-          </span>
         </a>
         <a
           href="tel:+420721419183"

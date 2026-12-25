@@ -16,6 +16,41 @@ const nextConfig: NextConfig = {
         destination: "/projekty/hernicentro-cz",
         permanent: true,
       },
+      {
+        source: "/projekty/hrs-sanitky",
+        destination: "/projekty/hrs-sanitky-cz",
+        permanent: true,
+      },
+      {
+        source: "/projekty/hernicentro",
+        destination: "/projekty/hernicentro-cz",
+        permanent: true,
+      },
+      {
+        source: "/projekty/racing-blood",
+        destination: "/projekty/racingblood-eu",
+        permanent: true,
+      },
+      {
+        source: "/projekty/rephone",
+        destination: "/projekty/rephone-cz",
+        permanent: true,
+      },
+      {
+        source: "/projekty/mapa-saun",
+        destination: "/projekty/mapasaun-cz",
+        permanent: true,
+      },
+      {
+        source: "/projekty/chytre-sazeni",
+        destination: "/projekty/chytresazeni-cz",
+        permanent: true,
+      },
+      {
+        source: "/navrh-homepage",
+        destination: "/",
+        permanent: true,
+      },
     ];
   },
 };

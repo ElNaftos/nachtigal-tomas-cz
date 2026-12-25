@@ -18,7 +18,7 @@ export function PageShell({
   width?: "narrow" | "wide";
 }) {
   return (
-    <>
+    <div className="modular-subpage">
       <SubpageNav />
       <main className="max-w-[1280px] mx-auto px-[clamp(24px,5vw,96px)] pt-10 pb-[140px] max-md:pb-24">
         <div className="mb-12">
@@ -26,7 +26,9 @@ export function PageShell({
         </div>
         <div className={width === "narrow" ? "max-w-[760px]" : ""}>{children}</div>
       </main>
-      <Footer />
-    </>
+      <div className="modular-subpage__footer">
+        <Footer />
+      </div>
+    </div>
   );
 }

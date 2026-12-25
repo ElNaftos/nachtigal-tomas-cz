@@ -2,6 +2,7 @@ export type Domain = {
   idx: string;
   name: string;
   description: string;
+  aliases?: string[];
   subject: string;
 };
 
@@ -10,48 +11,42 @@ export const domains: Domain[] = [
     idx: "A / 01",
     name: "ocni-optika.cz",
     description:
-      "Bundle 3 domén pro síť optik nebo e-shop s brýlemi. Včetně variant ocni-optik.cz a ocni-optiky.cz.",
+      "Balíček tří domén pro optiku, e-shop s brýlemi nebo síť poboček. Včetně",
+    aliases: ["ocni-optik.cz", "ocni-optiky.cz"],
     subject: "Zájem o domény oční-optika",
   },
   {
     idx: "A / 02",
     name: "zasoby.cz",
     description:
-      "Slovníková doména. Logistika, sklady, e-commerce, prepper komunita.",
+      "Pro logistiku, sklady, zásobování, e-commerce nebo krizové zásoby.",
     subject: "Zájem o doménu zásoby.cz",
   },
   {
     idx: "A / 03",
     name: "osoby.cz",
     description:
-      "Jedinečné slovo. HR platforma, CRM, public records, networking.",
+      "Pro HR, CRM, networking, profily nebo veřejné databáze.",
     subject: "Zájem o doménu osoby.cz",
   },
   {
     idx: "A / 04",
     name: "volnost.cz",
     description:
-      "Konceptuální. Cestování, lifestyle, finanční nezávislost, nábor.",
+      "Pro cestování, lifestyle, flexibilní práci nebo finanční nezávislost.",
     subject: "Zájem o doménu volnost.cz",
   },
   {
     idx: "A / 05",
-    name: "spravedlnost.cz",
-    description:
-      "Silná hodnotová doména. Právní služby, žurnalistika, advokacie.",
-    subject: "Zájem o doménu spravedlnost.cz",
-  },
-  {
-    idx: "A / 06",
     name: "ornitolog.cz",
     description:
-      "Niche, ale silná. Komunita pozorovatelů ptáků, e-shop s vybavením, blog.",
+      "Pro komunitu, magazín, katalog nebo e-shop s vybavením do přírody.",
     subject: "Zájem o doménu ornitolog.cz",
   },
   {
-    idx: "A / 07",
+    idx: "A / 06",
     name: "deepstack.cz",
-    description: "Tech / dev brand. Poker, AI infrastruktura, full-stack agentura.",
+    description: "Pro AI, vývoj, datové projekty nebo technologickou značku.",
     subject: "Zájem o doménu deepstack.cz",
   },
 ];
