@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import { notFound } from "next/navigation";
 import { PageShell } from "@/components/seo/PageShell";
 import { DetailView } from "@/components/seo/DetailView";
@@ -34,6 +35,7 @@ export async function generateMetadata({
       description: article.description,
       url,
       type: "article",
+      images: OG_IMAGES,
     },
   };
 }

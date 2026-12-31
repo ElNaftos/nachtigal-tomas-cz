@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { DEMO_URL } from "@/lib/demo";
+import { track } from "@/lib/track";
 import styles from "./DemoPopup.module.css";
 
 const SESSION_KEY = "tn-demo-popup-v1";
@@ -56,6 +57,7 @@ export function DemoPopup() {
         // Na nadpis, ne na tlačítko: čtečka okno přečte a náhodný Enter nic neotevře.
         titleRef.current?.focus();
         setShown(true);
+        track("demo_popup_view");
         return true;
       }
       return false;
@@ -88,7 +90,8 @@ export function DemoPopup() {
     };
   }, [shown]);
 
-  const close = useCallback(() => {
+  const close = useCallback((how?: string) => {
+    if (how) track("demo_popup_close", { zpusob: how });
     setShown(false);
     window.clearTimeout(closeTimer.current);
     // dialog.close() vrátí fokus tam, kde byl před otevřením
@@ -107,11 +110,11 @@ export function DemoPopup() {
       aria-describedby="demo-popup-text"
       onCancel={(event) => {
         event.preventDefault();
-        close();
+        close("esc");
       }}
       onClose={() => setShown(false)}
     >
-      <div className={styles.veil} onClick={close} aria-hidden="true" />
+      <div className={styles.veil} onClick={() => close("pozadi")} aria-hidden="true" />
 
       {armed ? (
         <div className={styles.panel}>
@@ -120,7 +123,7 @@ export function DemoPopup() {
             href={DEMO_URL}
             target="_blank"
             rel="noopener"
-            onClick={close}
+            onClick={() => close()}
             tabIndex={-1}
             aria-hidden="true"
           >
@@ -144,11 +147,11 @@ export function DemoPopup() {
 
           <div className={styles.copy}>
             <p className={styles.eyebrow}>EXPERIMENT / AI × WEB DESIGN</p>
-            <h2 id="demo-popup-title" ref={titleRef} tabIndex={-1}>Co všechno dnes dokáže web?</h2>
+            <h2 id="demo-popup-title" ref={titleRef} tabIndex={-1}>Chtěl jsem si udělat jednoduchý web.</h2>
             <p className={styles.text} id="demo-popup-text">
-              Chtěl jsem si vytvořit jednoduché osobní portfolio.
+              Pak jsem nechal umělou inteligenci trochu experimentovat.
               <br />
-              Možná jsem to trochu přehnal.
+              Asi jsem to přehnal.
             </p>
             <div className={styles.actions}>
               <a
@@ -156,18 +159,18 @@ export function DemoPopup() {
                 href={DEMO_URL}
                 target="_blank"
                 rel="noopener"
-                onClick={close}
+                onClick={() => close()}
               >
-                Spustit interaktivní ukázku <span aria-hidden="true">↗</span>
+                Podívat se na výsledek <span aria-hidden="true">↗</span>
                 <span className={styles.hidden}> (otevře se v novém panelu)</span>
               </a>
-              <button type="button" className={styles.secondary} onClick={close}>
+              <button type="button" className={styles.secondary} onClick={() => close("pokracovat")}>
                 Pokračovat na tomto webu
               </button>
             </div>
           </div>
 
-          <button type="button" className={styles.close} onClick={close} aria-label="Zavřít okno">
+          <button type="button" className={styles.close} onClick={() => close("krizek")} aria-label="Zavřít okno">
             <span aria-hidden="true" />
           </button>
         </div>

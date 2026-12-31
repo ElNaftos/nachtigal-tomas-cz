@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import { PageShell } from "@/components/seo/PageShell";
 import { IndexHeader } from "@/components/seo/IndexHeader";
 import { CardList } from "@/components/seo/CardList";
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
     description: servicesIndex.description,
     url: `${SITE_URL}/sluzby`,
     type: "website",
+    images: OG_IMAGES,
   },
 };
 

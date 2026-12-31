@@ -22,7 +22,7 @@ export default function PrivacyPage() {
 
       <div className={styles.content}>
         <aside className={styles.meta}>
-          <p>Platné od 12. srpna 2026</p>
+          <p>Platné od 31. prosince 2026</p>
           <p>
             Tomáš Nachtigal<br />
             IČO 17739675<br />
@@ -52,8 +52,10 @@ export default function PrivacyPage() {
             <h2>Jaké údaje a proč</h2>
             <h3>Komunikace a poptávky</h3>
             <p>
-              Když napíšete e-mail nebo zavoláte, zpracovávám údaje, které mi
+              Když napíšete e-mail, zavoláte nebo vyplníte poptávkový formulář, zpracovávám údaje, které mi
               sami sdělíte, zejména jméno, kontaktní údaje a obsah komunikace.
+              K poptávce z formuláře se uloží i to, z jaké kampaně jste přišli,
+              pokud to bylo v adrese odkazu.
               Důvodem je vyřízení poptávky, jednání o spolupráci a případné
               plnění smlouvy. Právním základem jsou kroky před uzavřením
               smlouvy, plnění smlouvy a oprávněný zájem na evidenci komunikace.
@@ -69,8 +71,8 @@ export default function PrivacyPage() {
             </p>
             <h3>Dobrovolná analytika</h3>
             <p>
-              Po vašem souhlasu se spustí Google Analytics 4. Zpracovává údaje
-              o používání webu, identifikátor prohlížeče, informace o zařízení
+              Po vašem souhlasu se spustí Google Analytics 4 na tomto webu a na
+              experience.nachtigal-tomas.cz. Zpracovává údaje o používání webu, identifikátor prohlížeče, informace o zařízení
               a prohlížeči a přibližnou polohu. Účelem je souhrnné měření
               návštěvnosti a zlepšování webu. Právním základem je váš souhlas,
               který můžete kdykoli odvolat v nastavení cookies.

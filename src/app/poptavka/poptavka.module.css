@@ -1,0 +1,262 @@
+.page {
+  display: flex;
+  flex-direction: column;
+}
+
+.layout {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 7vw, 8rem);
+  align-items: start;
+  padding: clamp(3rem, 7vw, 7rem) 0 clamp(2rem, 5vw, 5rem);
+}
+
+.intro h1 {
+  max-width: 8ch;
+  margin: 0;
+  font-size: clamp(3.2rem, 6.4vw, 6.8rem);
+  font-weight: 560;
+  line-height: 0.9;
+  letter-spacing: -0.065em;
+}
+
+.intro p {
+  margin: 2rem 0 0;
+  color: var(--legal-soft);
+  line-height: 1.8;
+}
+
+.intro a,
+.done a {
+  color: var(--legal-ink);
+  text-decoration-color: var(--legal-accent);
+  text-underline-offset: 0.3em;
+}
+
+.form {
+  display: grid;
+  gap: 1.9rem;
+}
+
+.form fieldset {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.form legend,
+.form label > span {
+  padding: 0;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.form fieldset label {
+  display: flex;
+  min-height: 3.5rem;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(23, 26, 24, 0.28);
+  cursor: pointer;
+}
+
+.form legend + label {
+  margin-top: 0.6rem;
+  border-top: 1px solid rgba(23, 26, 24, 0.28);
+}
+
+.form fieldset label > span {
+  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+  font-weight: 540;
+  letter-spacing: -0.03em;
+}
+
+.form fieldset label:has(:checked) > span {
+  color: var(--legal-accent);
+}
+
+/* čtvereček místo kolečka: stejný dílek jako v ukázce */
+.form input[type="radio"] {
+  width: 0.95rem;
+  height: 0.95rem;
+  flex: none;
+  margin: 0;
+  border: 1px solid var(--legal-ink);
+  appearance: none;
+  cursor: pointer;
+  transition: rotate 500ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.form input[type="radio"]:checked {
+  border-color: var(--legal-accent);
+  background: var(--legal-accent);
+  rotate: 90deg;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.pair label,
+.form > label {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.form small {
+  color: var(--legal-soft);
+  font-size: 0.95rem;
+}
+
+.form input:not([type="radio"]),
+.form textarea {
+  width: 100%;
+  min-height: 3.2rem;
+  border: 1px solid rgba(23, 26, 24, 0.42);
+  border-radius: 0;
+  padding: 0.8rem 0.9rem;
+  background: #f7f8f5;
+  color: var(--legal-ink);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.form textarea {
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.form input[aria-invalid="true"],
+.form textarea[aria-invalid="true"] {
+  border-color: var(--legal-accent);
+}
+
+.form :is(input, textarea, button):focus-visible,
+.done :is(a, button):focus-visible {
+  outline: 2px solid #18372e;
+  outline-offset: 3px;
+}
+
+.trap {
+  position: absolute;
+  left: -200vw;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.error {
+  margin: 0;
+  color: #8f3326;
+  font-weight: 560;
+}
+
+.error a {
+  color: inherit;
+}
+
+.submit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.6rem;
+}
+
+.submit button {
+  min-height: 3.4rem;
+  border: 1px solid var(--legal-accent);
+  padding: 0 1.8rem;
+  background: var(--legal-accent);
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 620;
+  letter-spacing: -0.02em;
+  transition: background 180ms ease;
+}
+
+.submit button:hover {
+  background: #8f3326;
+}
+
+.submit button:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.submit p {
+  flex: 1 1 15rem;
+  margin: 0;
+  color: var(--legal-soft);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.submit a {
+  color: inherit;
+}
+
+.done h2 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 3.6rem);
+  font-weight: 560;
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+  outline: none;
+}
+
+.done p {
+  max-width: 34rem;
+  margin: 1.4rem 0;
+  color: var(--legal-soft);
+  font-size: 1.1rem;
+  line-height: 1.55;
+}
+
+.done .test {
+  color: #8f3326;
+  font-weight: 560;
+}
+
+.back {
+  min-height: 2.75rem;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: var(--legal-ink);
+  cursor: pointer;
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--legal-accent);
+  text-underline-offset: 0.3em;
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 2.75rem;
+  }
+
+  .intro h1 {
+    font-size: clamp(3rem, 14vw, 4.6rem);
+  }
+
+  .intro p {
+    margin-top: 1.3rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .pair {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .form input[type="radio"] {
+    transition: none;
+  }
+}

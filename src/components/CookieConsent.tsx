@@ -2,10 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { GoogleAnalytics } from "@next/third-parties/google";
+import { CONSENT_KEY, readSharedConsent, setTrackingConsent, shareConsent } from "@/lib/track";
 
 type Consent = "accepted" | "rejected";
 
-const STORAGE_KEY = "tn-cookie-consent-v1";
+const STORAGE_KEY = CONSENT_KEY;
 
 function removeAnalyticsCookies(gaId: string) {
   (window as Window & Record<string, unknown>)[`ga-disable-${gaId}`] = true;
@@ -31,7 +32,8 @@ export function CookieConsent({ gaId }: { gaId?: string }) {
 
   useEffect(() => {
     try {
-      const stored = window.localStorage.getItem(STORAGE_KEY);
+      // Kdo se rozhodl v ukázce na subdoméně, toho se web už neptá.
+      const stored = window.localStorage.getItem(STORAGE_KEY) ?? readSharedConsent();
       if (stored === "accepted" || stored === "rejected") {
         setConsent(stored);
       }
@@ -40,6 +42,10 @@ export function CookieConsent({ gaId }: { gaId?: string }) {
     }
     setReady(true);
   }, []);
+
+  useEffect(() => {
+    if (ready) setTrackingConsent(consent);
+  }, [consent, ready]);
 
   useEffect(() => {
     if (!gaId || consent !== "accepted") return;
@@ -66,6 +72,7 @@ export function CookieConsent({ gaId }: { gaId?: string }) {
       // Souhlas platí alespoň pro aktuální návštěvu.
     }
 
+    shareConsent(nextConsent);
     if (nextConsent === "rejected") removeAnalyticsCookies(gaId);
     setConsent(nextConsent);
   };

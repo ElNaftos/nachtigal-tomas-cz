@@ -8,6 +8,8 @@ import {
 } from "next/font/google";
 import { Providers } from "@/components/Providers";
 import { CookieConsent } from "@/components/CookieConsent";
+import { Tracking } from "@/components/Tracking";
+import { OG_IMAGES } from "@/lib/og";
 import { RouteTransition } from "@/components/RouteTransition";
 import "./globals.css";
 import "./immersive-home.css";
@@ -77,21 +79,13 @@ export const metadata: Metadata = {
     siteName: "Tomáš Nachtigal",
     type: "website",
     locale: "cs_CZ",
-    images: [
-      {
-        url: "/og-nachtigal-2026.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Tomáš Nachtigal — tvorba webů a redesign",
-        type: "image/jpeg",
-      },
-    ],
+    images: OG_IMAGES,
   },
   twitter: {
     card: "summary_large_image",
     title: "Tomáš Nachtigal — tvorba webů a redesign",
     description: SITE_DESCRIPTION,
-    images: ["/og-nachtigal-2026.jpg"],
+    images: OG_IMAGES,
   },
   robots: {
     index: true,
@@ -336,6 +330,7 @@ export default function RootLayout({
         </Providers>
         <script dangerouslySetInnerHTML={{ __html: routeTransitionScript }} />
         <CookieConsent gaId={GA_ID} />
+        <Tracking />
       </body>
     </html>
   );

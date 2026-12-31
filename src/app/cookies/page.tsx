@@ -23,7 +23,7 @@ export default function CookiesPage() {
 
       <div className={styles.content}>
         <aside className={styles.meta}>
-          <p>Platné od 12. srpna 2026</p>
+          <p>Platné od 31. prosince 2026</p>
           <p>Analytika se spouští pouze po souhlasu.</p>
           <p>
             Tomáš Nachtigal<br />
@@ -63,6 +63,24 @@ export default function CookiesPage() {
                   <td>Zapamatování volby souhlasu v localStorage.</td>
                   <td>Tento web</td>
                   <td>Do smazání dat webu nebo změny verze souhlasu</td>
+                </tr>
+                <tr>
+                  <td>tn-consent</td>
+                  <td>Sdílení volby souhlasu mezi tímto webem a experience.nachtigal-tomas.cz.</td>
+                  <td>Tento web</td>
+                  <td>180 dní</td>
+                </tr>
+                <tr>
+                  <td>tn-demo-popup-v1</td>
+                  <td>Aby se pozvánka na interaktivní ukázku nezobrazila dvakrát, v sessionStorage.</td>
+                  <td>Tento web</td>
+                  <td>Do zavření panelu</td>
+                </tr>
+                <tr>
+                  <td>tn-utm</td>
+                  <td>Z jaké kampaně jste přišli, v sessionStorage. Ukládá se jen se souhlasem.</td>
+                  <td>Tento web</td>
+                  <td>Do zavření panelu</td>
                 </tr>
                 <tr>
                   <td>tn-route-transition</td>
