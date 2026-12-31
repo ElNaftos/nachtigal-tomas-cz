@@ -9,6 +9,8 @@ export type MobileMenuItem = {
   href: string;
   meta?: string;
   download?: string;
+  /** Otevře se v novém panelu a v menu je zvýrazněná. */
+  external?: boolean;
 };
 
 export function MobileMenu({
@@ -121,6 +123,22 @@ export function MobileMenu({
                     {item.meta ? <small>{item.meta}</small> : null}
                   </>
                 );
+
+                if (item.external) {
+                  return (
+                    <a
+                      className={styles.featured}
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener"
+                      onClick={close}
+                      key={`${item.href}-${item.label}`}
+                    >
+                      {content}
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  );
+                }
 
                 return item.download ? (
                   <a

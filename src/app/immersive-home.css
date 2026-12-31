@@ -139,6 +139,7 @@
 .immersive-home .site-header > nav {
   display: flex;
   align-items: center;
+  align-self: center;
   gap: clamp(0.8rem, 2vw, 2rem);
   font-family: var(--font-geist-mono), monospace;
   font-size: var(--type-caption);
@@ -184,6 +185,31 @@
 .immersive-home .site-header > nav button:focus-visible::after {
   transform: scaleX(1);
   transform-origin: left;
+}
+
+/* Ukázka webu: jediná plná položka navigace. */
+.immersive-home .site-header > nav a.nav-demo {
+  padding: 0.62rem 0.85rem;
+  margin-block: -0.62rem;
+  background: var(--accent);
+  color: #fff;
+  white-space: nowrap;
+  transition: background 180ms ease;
+}
+
+.immersive-home .site-header > nav a.nav-demo::after {
+  display: none;
+}
+
+.immersive-home .site-header > nav a.nav-demo:hover,
+.immersive-home .site-header > nav a.nav-demo:focus-visible {
+  background: var(--ink);
+  color: #fff;
+}
+
+.immersive-home .site-header > nav a.nav-demo:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 .immersive-home .scene-layer {

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { MobileMenu } from "@/components/MobileMenu";
+import { DEMO_LABEL, DEMO_URL } from "@/lib/demo";
 
 /**
  * Decentní horní lišta pro podstránky SEO/GEO vrstvy.
@@ -38,6 +39,14 @@ export function SubpageNav() {
           >
             CV
           </Link>
+          <a
+            href={DEMO_URL}
+            target="_blank"
+            rel="noopener"
+            className="whitespace-nowrap bg-[var(--cream)] px-4 py-2 text-white transition-colors hover:bg-[var(--ink)]"
+          >
+            {DEMO_LABEL} <span aria-hidden="true">↗</span>
+          </a>
         </div>
         <MobileMenu
           items={[
@@ -47,6 +56,7 @@ export function SubpageNav() {
             { label: "Služby", href: "/sluzby" },
             { label: "Znalosti", href: "/znalosti" },
             { label: "Profesní CV", href: "/cv" },
+            { label: DEMO_LABEL, href: DEMO_URL, external: true },
           ]}
         />
       </nav>

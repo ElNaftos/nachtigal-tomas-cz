@@ -9,7 +9,8 @@ import { PortfolioChat } from "@/components/immersive/ui/PortfolioChat";
 import { MobileMenu } from "@/components/MobileMenu";
 import { useReducedMotion } from "@/hooks/immersive/useReducedMotion";
 import { CookieSettingsButton } from "@/components/CookieSettingsButton";
-import { LeadPopup } from "@/components/immersive/ui/LeadPopup";
+import { DemoPopup } from "@/components/immersive/ui/DemoPopup";
+import { DEMO_LABEL, DEMO_URL } from "@/lib/demo";
 
 const storyChapters = [
   {
@@ -286,6 +287,9 @@ export function Experience() {
           <a href="#kontakt">Kontakt</a>
           <Link href="/cv">CV</Link>
           <a href="#domeny">Ostatní</a>
+          <a className="nav-demo" href={DEMO_URL} target="_blank" rel="noopener">
+            {DEMO_LABEL} <span aria-hidden="true">↗</span>
+          </a>
         </nav>
         <MobileMenu
           items={[
@@ -295,6 +299,7 @@ export function Experience() {
             { label: "Ostatní", href: "#domeny" },
             { label: "Kontakt", href: "#kontakt" },
             { label: "Profesní CV", href: "/cv" },
+            { label: DEMO_LABEL, href: DEMO_URL, external: true },
           ]}
         />
       </header>
@@ -434,7 +439,8 @@ export function Experience() {
             LinkedIn
           </a>
         </nav>
-        <nav className="site-footer__legal" aria-label="Právní informace">
+        <nav className="site-footer__legal" aria-label="Služby a právní informace">
+          <Link href="/sluzby">Služby</Link>
           <Link href="/ochrana-osobnich-udaju">Ochrana osobních údajů</Link>
           <Link href="/cookies">Cookies</Link>
           <CookieSettingsButton />
@@ -442,7 +448,7 @@ export function Experience() {
         <Link className="site-footer__bored" href="/nuda">Nudíš se?</Link>
       </footer>
 
-      <LeadPopup />
+      <DemoPopup />
     </>
   );
 }
