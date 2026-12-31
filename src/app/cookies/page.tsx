@@ -66,7 +66,7 @@ export default function CookiesPage() {
                 </tr>
                 <tr>
                   <td>tn-consent</td>
-                  <td>Sdílení volby souhlasu mezi tímto webem a experience.nachtigal-tomas.cz.</td>
+                  <td>Sdílení volby souhlasu mezi tímto webem a interaktivní ukázkou.</td>
                   <td>Tento web</td>
                   <td>180 dní</td>
                 </tr>

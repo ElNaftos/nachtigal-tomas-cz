@@ -71,8 +71,8 @@ export default function PrivacyPage() {
             </p>
             <h3>Dobrovolná analytika</h3>
             <p>
-              Po vašem souhlasu se spustí Google Analytics 4 na tomto webu a na
-              experience.nachtigal-tomas.cz. Zpracovává údaje o používání webu, identifikátor prohlížeče, informace o zařízení
+              Po vašem souhlasu se spustí Google Analytics 4 na tomto webu
+              i v interaktivní ukázce, na kterou odkazuje. Zpracovává údaje o používání webu, identifikátor prohlížeče, informace o zařízení
               a prohlížeči a přibližnou polohu. Účelem je souhrnné měření
               návštěvnosti a zlepšování webu. Právním základem je váš souhlas,
               který můžete kdykoli odvolat v nastavení cookies.
