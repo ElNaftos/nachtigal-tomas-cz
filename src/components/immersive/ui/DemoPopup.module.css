@@ -66,7 +66,7 @@
   display: block;
   min-height: 31rem;
   /* první snímek i pod videem: Safari jinak při otevření problikne černě */
-  background: #161718 url("/demo/avatar.webp") center / cover;
+  background: #161718 url("/demo/clovek.webp") center / cover;
   overflow: hidden;
 }
 

@@ -130,8 +130,8 @@ export function DemoPopup() {
             {withVideo ? (
               <video
                 ref={videoRef}
-                src="/demo/avatar.mp4"
-                poster="/demo/avatar.webp"
+                src="/demo/clovek.mp4"
+                poster="/demo/clovek.webp"
                 width={960}
                 height={720}
                 preload="auto"
@@ -141,7 +141,7 @@ export function DemoPopup() {
               />
             ) : (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src="/demo/avatar.webp" width={960} height={720} alt="" />
+              <img src="/demo/clovek.webp" width={960} height={720} alt="" />
             )}
           </a>
 
