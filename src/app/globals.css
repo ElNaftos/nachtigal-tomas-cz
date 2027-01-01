@@ -385,9 +385,7 @@ body.has-immersive-home::before {
    potřebují prostor i mimo per-letter wrapper z AnimatedText. */
 h1,
 h2,
-h3,
-.headline-xl,
-.headline-lg {
+h3 {
   line-height: 1.15;
   padding-top: 0.1em;
   overflow: visible;
@@ -415,93 +413,4 @@ h3,
 .it {
   font-style: italic;
   color: var(--cream);
-}
-
-.quote {
-  font-style: italic;
-  color: var(--ink-mute);
-}
-
-/* Email subtle glow */
-@keyframes subtle-glow {
-  0%, 100% {
-    text-shadow: 0 0 0 transparent;
-  }
-  50% {
-    text-shadow: 0 0 20px rgba(212, 207, 198, 0.15);
-  }
-}
-
-.email-glow {
-  animation: subtle-glow 4s ease-in-out infinite;
-}
-
-/* Profile photo coin flip */
-@keyframes coin-flip {
-  0% {
-    transform: rotateY(0deg);
-  }
-  100% {
-    transform: rotateY(360deg);
-  }
-}
-
-.coin-flip-trigger {
-  perspective: 600px;
-}
-
-.coin-flip-image {
-  transform-style: preserve-3d;
-}
-
-@media (hover: hover) {
-  .coin-flip-trigger:hover .coin-flip-image {
-    animation: coin-flip 0.8s cubic-bezier(0.33, 1, 0.68, 1) forwards;
-  }
-}
-
-/* Stat row used in intro stack */
-.stat-item {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
-  font-size: 12px;
-  color: var(--ink);
-  padding: 6px 0;
-}
-.stat-item .num {
-  color: var(--ink-mute);
-  font-size: 10px;
-}
-
-/* Tag pill on project cards */
-.tag-pill {
-  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--ink-dim);
-  padding: 5px 10px;
-  border: 1px solid var(--rule);
-  border-radius: 2px;
-  display: inline-block;
-}
-
-/* Visit CTA */
-.visit-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
-  font-size: 12px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--cream);
-  padding-bottom: 6px;
-  border-bottom: 1px solid var(--cream);
-  transition: gap 0.3s ease;
-}
-.visit-cta:hover {
-  gap: 16px;
 }

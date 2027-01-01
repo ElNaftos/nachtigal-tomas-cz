@@ -6,7 +6,6 @@ import {
   Inter,
   JetBrains_Mono,
 } from "next/font/google";
-import { Providers } from "@/components/Providers";
 import { CookieConsent } from "@/components/CookieConsent";
 import { Tracking } from "@/components/Tracking";
 import { OG_IMAGES } from "@/lib/og";
@@ -325,9 +324,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-        <Providers>
-          <RouteTransition>{children}</RouteTransition>
-        </Providers>
+        <RouteTransition>{children}</RouteTransition>
         <script dangerouslySetInnerHTML={{ __html: routeTransitionScript }} />
         <CookieConsent gaId={GA_ID} />
         <Tracking />

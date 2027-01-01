@@ -1,7 +1,6 @@
-// Pre-optimize public assets pro PageSpeed (Vercel free tier má quota
-// na image transformations, takže next/image používáme s `unoptimized: true`).
-// Tento skript zmenší zdrojové WebPy přímo v public/, aby odpovídaly
-// zobrazované velikosti. Tracked v gitu — reversible.
+// Zmenší WebP obrázky v public/ na velikost, ve které se na webu zobrazují.
+// Přepisuje zdrojové soubory, před spuštěním je měj uložené v gitu.
+// Spuštění: node scripts/resize-images.mjs
 
 import sharp from "sharp";
 import { readdirSync, statSync, writeFileSync } from "node:fs";
