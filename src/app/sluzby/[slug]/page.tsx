@@ -4,8 +4,7 @@ import { notFound } from "next/navigation";
 import { PageShell } from "@/components/seo/PageShell";
 import { DetailView } from "@/components/seo/DetailView";
 import { services } from "@/data/seo/services";
-
-const SITE_URL = "https://nachtigal-tomas.cz";
+import { SITE_URL } from "@/lib/site";
 
 export const dynamicParams = false;
 

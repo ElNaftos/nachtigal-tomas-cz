@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import Link from "next/link";
 import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 import styles from "../legal.module.css";
@@ -7,6 +8,13 @@ export const metadata: Metadata = {
   title: "Zásady používání cookies",
   description: "Informace o cookies a analytice na webu Tomáše Nachtigala.",
   alternates: { canonical: "/cookies" },
+  openGraph: {
+    title: "Zásady používání cookies — Tomáš Nachtigal",
+    description: "Informace o cookies a analytice na webu Tomáše Nachtigala.",
+    url: "/cookies",
+    type: "website",
+    images: OG_IMAGES,
+  },
 };
 
 export default function CookiesPage() {

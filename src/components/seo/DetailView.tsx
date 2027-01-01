@@ -5,6 +5,7 @@ import { Faq } from "./Faq";
 import { RelatedLinks } from "./RelatedLinks";
 import { ContactCta } from "./ContactCta";
 import { JsonLd } from "./JsonLd";
+import { ProofList } from "./ProofList";
 
 /**
  * Vykreslí detailní stránku (služba / případová studie / znalostní článek)
@@ -91,7 +92,9 @@ export function DetailView({
         <ContentBlocks blocks={page.blocks} />
       </div>
 
-      {page.cta ? <ContactCta text={page.cta} /> : null}
+      {page.proof ? <ProofList items={page.proof} /> : null}
+
+      <ContactCta text={page.cta} leadType={page.leadType} source={page.slug} />
 
       {page.faq && page.faq.length > 0 ? <Faq items={page.faq} /> : null}
 

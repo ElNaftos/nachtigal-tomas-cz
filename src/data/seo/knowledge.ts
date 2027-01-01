@@ -42,7 +42,7 @@ export const knowledgeIndex = {
     "Praktické vysvětlení pojmů kolem tvorby webů, SEO, GEO, landing pages, e-shopů, obsahu a digitálních nástrojů.",
   h1: "Znalosti",
   lead: [
-    "Tady najdeš jednoduché vysvětlení pojmů kolem webů, e-shopů, SEO, GEO, obsahu a digitálních nástrojů.",
+    "Tady najdete jednoduché vysvětlení pojmů kolem webů, e-shopů, SEO, GEO, obsahu a digitálních nástrojů.",
     "Ne akademicky. Ne agenturně. Spíš prakticky: co daná věc znamená, proč na ní záleží a kdy ji řešit.",
     "Cílem téhle sekce je pomoct lidem zorientovat se dřív, než začnou řešit nový web, e-shop nebo úpravy stávajícího projektu.",
   ],
@@ -132,7 +132,7 @@ export const knowledge: DetailPage[] = [
     crumb: "Co je GEO optimalizace",
     lead: [
       "GEO je optimalizace obsahu pro generativní vyhledávání a AI nástroje.",
-      "Zní to složitě, ale základní princip je jednoduchý: web musí být napsaný a strukturovaný tak, aby AI dokázala pochopit, kdo jsi, co děláš, v čem jsi relevantní a jaké informace na webu jsou důležité.",
+      "Zní to složitě, ale základní princip je jednoduchý: web musí být napsaný a strukturovaný tak, aby AI dokázala pochopit, kdo jste, co děláte, v čem jste relevantní a jaké informace na webu jsou důležité.",
     ],
     blocks: [
       {
@@ -143,7 +143,7 @@ export const knowledge: DetailPage[] = [
       {
         kind: "ul",
         items: [
-          "jasné vysvětlení, kdo jsi a co děláš",
+          "jasné vysvětlení, kdo jste a co děláte",
           "strukturované stránky služeb",
           "otázky a odpovědi",
           "případové studie",
@@ -189,7 +189,7 @@ export const knowledge: DetailPage[] = [
       },
       {
         q: "Musím kvůli GEO měnit celý web?",
-        a: "Nemusíš. Často stačí vytvořit lepší obsahovou vrstvu: služby, FAQ, případové studie, znalostní články a strukturovaná data.",
+        a: "Nemusíte. Často stačí vytvořit lepší obsahovou vrstvu: služby, FAQ, případové studie, znalostní články a strukturovaná data.",
       },
       {
         q: "Pomáhají FAQ otázky AI vyhledávání?",
@@ -222,12 +222,12 @@ export const knowledge: DetailPage[] = [
       {
         kind: "ul",
         items: [
-          "spouštíš novou službu",
-          "chceš propagovat konkrétní nabídku",
-          "pouštíš reklamu",
-          "potřebuješ vysvětlit jeden produkt",
-          "chceš sbírat poptávky",
-          "nechceš posílat lidi na přeplněnou homepage",
+          "spouštíte novou službu",
+          "chcete propagovat konkrétní nabídku",
+          "pouštíte reklamu",
+          "potřebujete vysvětlit jeden produkt",
+          "chcete sbírat poptávky",
+          "nechcete posílat lidi na přeplněnou homepage",
         ],
       },
       { kind: "h2", text: "Co má dobrá landing page obsahovat" },
@@ -256,7 +256,7 @@ export const knowledge: DetailPage[] = [
       { kind: "h2", text: "Shrnutí" },
       {
         kind: "p",
-        text: "Landing page je užitečná hlavně tehdy, když potřebuješ zaměřit pozornost na jednu konkrétní věc. Není to stránka pro všechno. Je to stránka, která má vést k jednomu rozhodnutí.",
+        text: "Landing page je užitečná hlavně tehdy, když potřebujete zaměřit pozornost na jednu konkrétní věc. Není to stránka pro všechno. Je to stránka, která má vést k jednomu rozhodnutí.",
       },
     ],
     faq: [
@@ -289,16 +289,16 @@ export const knowledge: DetailPage[] = [
     h1: "Jak připravit zadání pro nový web",
     crumb: "Jak připravit zadání pro web",
     lead: [
-      "Dobré zadání ušetří hodně času. Neznamená to, že musíš mít všechno dokonale promyšlené. Ale čím jasněji víš, co má web dělat, tím větší šance, že výsledek bude dávat smysl.",
+      "Dobré zadání ušetří hodně času. Neznamená to, že musíte mít všechno dokonale promyšlené. Ale čím jasněji víte, co má web dělat, tím větší šance, že výsledek bude dávat smysl.",
       "Nejhorší zadání je: „Chci moderní web.“",
       "To samo o sobě nic neříká. Moderní web může znamenat cokoliv. Důležitější je vědět, pro koho web je, co má vysvětlit a jaký má mít výsledek.",
     ],
     blocks: [
       { kind: "h2", text: "Co si připravit" },
-      { kind: "h3", text: "1. Co děláš" },
+      { kind: "h3", text: "1. Co děláte" },
       {
         kind: "p",
-        text: "Napiš jednoduše, co nabízíš. Bez odborných frází. Tak, aby to pochopil člověk, který tě nezná.",
+        text: "Napište jednoduše, co nabízíte. Bez odborných frází. Tak, aby to pochopil člověk, který vás nezná.",
       },
       { kind: "h3", text: "2. Pro koho to je" },
       {
@@ -315,15 +315,15 @@ export const knowledge: DetailPage[] = [
         kind: "p",
         text: "Typicky homepage, služby, o mně, projekty, reference, kontakt. U e-shopu kategorie, produkty, poradna a důvěryhodnostní stránky.",
       },
-      { kind: "h3", text: "5. Co tě odlišuje" },
+      { kind: "h3", text: "5. Co vás odlišuje" },
       {
         kind: "p",
         text: "Nemusí to být nic světoborného. Někdy stačí zkušenost, rychlost, osobní přístup, konkrétní specializace nebo lepší vysvětlení služby.",
       },
-      { kind: "h3", text: "6. Jaké máš podklady" },
+      { kind: "h3", text: "6. Jaké máte podklady" },
       {
         kind: "p",
-        text: "Logo, fotky, texty, reference, starý web, odkazy na konkurenci, ukázky stylu, který se ti líbí.",
+        text: "Logo, fotky, texty, reference, starý web, odkazy na konkurenci, ukázky stylu, který se vám líbí.",
       },
       { kind: "h2", text: "Jednoduchá šablona zadání" },
       {
@@ -339,7 +339,7 @@ export const knowledge: DetailPage[] = [
     faq: [
       {
         q: "Musím mít předem hotové texty?",
-        a: "Nemusíš. Stačí mít základní informace. Texty se dají připravit během tvorby webu.",
+        a: "Nemusíte. Stačí mít základní informace. Texty se dají připravit během tvorby webu.",
       },
       {
         q: "Musím vědět přesně, jak má web vypadat?",
@@ -347,7 +347,7 @@ export const knowledge: DetailPage[] = [
       },
       {
         q: "Stačí poslat odkazy na konkurenci?",
-        a: "Pomůže to, ale nestačí. Je dobré říct, co se ti na daných webech líbí nebo nelíbí.",
+        a: "Pomůže to, ale nestačí. Je dobré říct, co se vám na daných webech líbí nebo nelíbí.",
       },
     ],
     related: {
@@ -376,8 +376,8 @@ export const knowledge: DetailPage[] = [
       {
         kind: "ul",
         items: [
-          "rychle vysvětlit, kdo jsi",
-          "jasně říct, co nabízíš",
+          "rychle vysvětlit, kdo jste",
+          "jasně říct, co nabízíte",
           "ukázat, pro koho to je",
           "vzbudit důvěru",
           "fungovat dobře na mobilu",
@@ -395,7 +395,7 @@ export const knowledge: DetailPage[] = [
         kind: "ul",
         items: [
           "Chápe návštěvník do pěti vteřin, kde je?",
-          "Ví, co nabízíš?",
+          "Ví, co nabízíte?",
           "Ví, proč by měl zůstat?",
           "Najde kontakt?",
           "Je web čitelný na mobilu?",

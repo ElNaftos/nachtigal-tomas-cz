@@ -7,31 +7,38 @@ const columns: { heading: string; links: FooterLink[] }[] = [
     heading: "Služby",
     links: [
       { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
+      { label: "Redesign webu", href: "/sluzby/redesign-webu" },
+      { label: "Webové aplikace", href: "/sluzby/webove-aplikace" },
+      { label: "Interní nástroje", href: "/sluzby/interni-systemy" },
+      { label: "Automatizace a AI", href: "/sluzby/ai-automatizace" },
+      { label: "Prototyp a první verze", href: "/sluzby/prototyp-mvp" },
       { label: "Tvorba e-shopů", href: "/sluzby/tvorba-eshopu" },
       { label: "Úpravy Shoptetu", href: "/sluzby/shoptet-upravy" },
-      { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
-      { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
+      { label: "SEO a GEO", href: "/sluzby/seo-geo-optimalizace" },
     ],
   },
   {
     heading: "Projekty",
     links: [
-      { label: "HRS Sanitky", href: "/projekty/hrs-sanitky-cz" },
-      { label: "HerniCentro.cz", href: "/projekty/hernicentro-cz" },
-      { label: "Racingblood.eu", href: "/projekty/racingblood-eu" },
-      { label: "RePhone.cz", href: "/projekty/rephone-cz" },
-      { label: "Bladers.cz", href: "/projekty/bladers-cz" },
+      { label: "Volnost.cz", href: "/projekty/volnost-cz" },
       { label: "MapaSaun.cz", href: "/projekty/mapasaun-cz" },
-      { label: "ChytreSazeni.cz", href: "/projekty/chytresazeni-cz" },
-      { label: "Bladers.eu", href: "/projekty/bladers-eu" },
+      { label: "Osoby.cz", href: "/projekty/osoby-cz" },
+      { label: "Spravedlnost.cz", href: "/projekty/spravedlnost-cz" },
+      { label: "Archa", href: "/projekty/archa" },
+      { label: "Bladers.cz", href: "/projekty/bladers-cz" },
+      { label: "Interaktivní ukázka", href: "/projekty/interaktivni-ukazka" },
+      { label: "Všechny projekty", href: "/projekty" },
     ],
   },
   {
-    heading: "Znalosti",
+    heading: "Znalosti a kontakt",
     links: [
       { label: "Co je SEO", href: "/znalosti/co-je-seo" },
       { label: "Co je GEO optimalizace", href: "/znalosti/co-je-geo-optimalizace" },
       { label: "Jak připravit zadání pro web", href: "/znalosti/jak-pripravit-zadani-pro-web" },
+      { label: "Poptávka", href: "/poptavka" },
+      { label: "Ochrana osobních údajů", href: "/ochrana-osobnich-udaju" },
+      { label: "Cookies", href: "/cookies" },
     ],
   },
 ];
@@ -41,7 +48,7 @@ type FooterProps = {
 };
 
 export function Footer({
-  description = "Weby, e-shopy a datové nástroje. Od problému k funkčnímu řešení.",
+  description = "Weby, aplikace a automatizace. Od problému k funkčnímu řešení.",
 }: FooterProps = {}) {
   return (
     <footer className="border-t border-[var(--rule-soft)]">
@@ -81,7 +88,7 @@ export function Footer({
 
         {/* Spodní lišta — copyright + CV */}
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--rule-soft)] py-7 font-mono text-[13px] tracking-[0.14em] uppercase text-[var(--ink-mute)]">
-          <span>© 2026 Tomáš Nachtigal</span>
+          <span>© 2027 Tomáš Nachtigal</span>
           <div className="flex items-center gap-5">
             <Link
               href="/cv"

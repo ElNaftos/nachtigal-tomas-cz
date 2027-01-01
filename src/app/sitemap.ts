@@ -2,40 +2,33 @@ import type { MetadataRoute } from "next";
 import { serviceCards } from "@/data/seo/services";
 import { caseCards } from "@/data/seo/cases";
 import { knowledgeCards } from "@/data/seo/knowledge";
+import { SITE_URL } from "@/lib/site";
 
-const SITE_URL = "https://nachtigal-tomas.cz";
+/**
+ * Datum poslední skutečné změny obsahu. Měňte ho ručně, když se text opravdu změní:
+ * datum, které se posune při každém nasazení, vyhledávače přestanou brát vážně.
+ */
+const UPDATED = {
+  uvod: "2027-01-02",
+  cv: "2026-12-25",
+  sluzby: "2027-01-02",
+  projekty: "2027-01-02",
+  znalosti: "2026-06-28",
+  poptavka: "2027-01-02",
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const page = (path: string, lastModified: string) => ({ url: `${SITE_URL}${path}`, lastModified });
 
-  const staticPages: MetadataRoute.Sitemap = [
-    { url: SITE_URL, lastModified: now, changeFrequency: "monthly", priority: 1 },
-    { url: `${SITE_URL}/cv`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${SITE_URL}/sluzby`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${SITE_URL}/projekty`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${SITE_URL}/znalosti`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
+  return [
+    page("/", UPDATED.uvod),
+    page("/poptavka", UPDATED.poptavka),
+    page("/sluzby", UPDATED.sluzby),
+    ...serviceCards.map((s) => page(`/sluzby/${s.slug}`, UPDATED.sluzby)),
+    page("/projekty", UPDATED.projekty),
+    ...caseCards.map((c) => page(`/projekty/${c.slug}`, UPDATED.projekty)),
+    page("/znalosti", UPDATED.znalosti),
+    ...knowledgeCards.map((k) => page(`/znalosti/${k.slug}`, UPDATED.znalosti)),
+    page("/cv", UPDATED.cv),
   ];
-
-  const servicePages: MetadataRoute.Sitemap = serviceCards.map((s) => ({
-    url: `${SITE_URL}/sluzby/${s.slug}`,
-    lastModified: now,
-    changeFrequency: "monthly",
-    priority: 0.7,
-  }));
-
-  const projectPages: MetadataRoute.Sitemap = caseCards.map((c) => ({
-    url: `${SITE_URL}/projekty/${c.slug}`,
-    lastModified: now,
-    changeFrequency: "monthly",
-    priority: 0.6,
-  }));
-
-  const knowledgePages: MetadataRoute.Sitemap = knowledgeCards.map((c) => ({
-    url: `${SITE_URL}/znalosti/${c.slug}`,
-    lastModified: now,
-    changeFrequency: "monthly",
-    priority: 0.5,
-  }));
-
-  return [...staticPages, ...servicePages, ...projectPages, ...knowledgePages];
 }

@@ -11,18 +11,31 @@ import { useReducedMotion } from "@/hooks/immersive/useReducedMotion";
 import { useSteadyViewport } from "@/hooks/immersive/useSteadyViewport";
 import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 import { DemoPopup } from "@/components/immersive/ui/DemoPopup";
+import { DemoStrip } from "@/components/immersive/ui/DemoStrip";
+import { ACTIVE_MESSAGE, MESSAGES, isMessageKey, type MessageKey } from "@/data/messages";
 import { DEMO_LABEL, DEMO_URL } from "@/lib/demo";
+import { LEAD_TYPES, type LeadType } from "@/lib/lead";
 
-const storyChapters = [
-  {
-    id: "uvod",
-    title: (
-      <>
-        Pár vteřin. Tolik má web na to <em>přesvědčit.</em>
-      </>
-    ),
-    body: "Web musí dobře vypadat, dobře fungovat a nakonec i prodávat - přesvědčit člověka, který na něj přijde, že jste ta správná volba.",
-  },
+type Chapter = {
+  id: string;
+  title?: React.ReactNode;
+  body?: string;
+  links?: { label: string; href: string }[];
+  steps?: { title: string; text: string }[];
+};
+
+/** Jen údaje, které si návštěvník může hned ověřit na webu projektu. */
+const HERO_FACTS = [
+  { value: "732", label: "saun na jedné mapě", href: "/projekty/mapasaun-cz" },
+  { value: "90 000+", label: "nabídek práce", href: "/projekty/volnost-cz" },
+  { value: "0", label: "internetu potřebuje Archa", href: "/projekty/archa" },
+];
+
+const CONTACT_TYPES: LeadType[] = ["web", "nastroj", "automatizace"];
+
+const storyChapters: Chapter[] = [
+  // Text úvodu je v data/messages.tsx
+  { id: "uvod" },
   {
     id: "novy-web",
     title: (
@@ -30,7 +43,11 @@ const storyChapters = [
         Web je způsob, jak váš nápad dostat do <em>reality.</em>
       </>
     ),
-    body: "Máte vysněný projekt, ale zatím jen v hlavě nebo na papíře? Web je první krok, jak ho ukázat světu a proměnit v něco, co lidé můžou najít. Pomůžu vám ho tam dostat.",
+    body: "Máte projekt zatím jen v hlavě nebo na papíře? Postavím první verzi, kterou si otevřete v telefonu a můžete ukázat lidem. Teprve pak se rozhodnete, co dál.",
+    links: [
+      { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
+      { label: "Prototyp a první verze", href: "/sluzby/prototyp-mvp" },
+    ],
   },
   {
     id: "redesign",
@@ -39,36 +56,45 @@ const storyChapters = [
         Zastaralý nebo pomalý web vás <em>stojí víc</em>, než si myslíte.
       </>
     ),
-    body: "Zákazník, který na webu nenajde rychle to, co hledá, prostě zavře okno a zkusí to jinde - a to se dřív nebo později projeví na tržbách.",
+    body: "Zákazník, který na webu rychle nenajde, co hledá, zavře okno a zkusí to jinde. Projdu, co na současném webu funguje, a předělám to, co ne.",
+    links: [
+      { label: "Redesign webu", href: "/sluzby/redesign-webu" },
+      { label: "Úpravy Shoptetu", href: "/sluzby/shoptet-upravy" },
+    ],
   },
   {
     id: "reseni",
     title: (
       <>
-        Nejdřív rozeberu zadání. Potom poskládám <em>strukturu.</em>
+        Co děláte každý den ručně, může udělat <em>nástroj.</em>
       </>
     ),
-    body: "Rozeberu, co má web dělat, najdu souvislosti mezi obsahem, cestou zákazníka a cílem - a z toho poskládám strukturu, která funguje. Nemusí to být běh na dlouhou trať. Čím dřív je web hotový, tím dřív začne dělat svoji práci.",
+    body: "Přepisování mezi tabulkami, třídění poptávek, hlídání změn. Rozeberu, co se opakuje, a postavím aplikaci nebo automatizaci, která to vezme za vás. Kontrola zůstane u člověka.",
+    links: [
+      { label: "Automatizace a AI", href: "/sluzby/ai-automatizace" },
+      { label: "Nástroje místo Excelu", href: "/sluzby/interni-systemy" },
+      { label: "Webové aplikace", href: "/sluzby/webove-aplikace" },
+    ],
   },
   {
     id: "postup",
     title: (
       <>
-        Co zahrnuje proces <em>tvorby?</em>
+        Jak to bude <em>probíhat</em>
       </>
     ),
     steps: [
       {
         title: "Úvodní rozhovor",
-        text: "probereme, co má web pro váš byznys udělat a co dnes nefunguje.",
+        text: "probereme, co má výsledek udělat a co dnes nefunguje.",
       },
       {
         title: "Audit a nabídka",
-        text: "projdu váš současný web (pokud existuje) a pošlu konkrétní rozsah, termín a cenu.",
+        text: "projdu současný web nebo postup a pošlu konkrétní rozsah, termín a cenu.",
       },
       {
         title: "Strategie a struktura",
-        text: "najdu souvislosti mezi obsahem, cestou zákazníka a cílem webu a navrhnu, jak budou stránky poskládané.",
+        text: "navrhnu, jak budou stránky nebo obrazovky poskládané, aby vedly k cíli.",
       },
       {
         title: "Obsah",
@@ -76,7 +102,7 @@ const storyChapters = [
       },
       {
         title: "Tvorba",
-        text: "postavím jednotlivé stránky, naplním je obsahem a provedu všechna technická nastavení.",
+        text: "stavím po částech, které si můžete průběžně otevřít a vyzkoušet.",
       },
       {
         title: "Testování",
@@ -84,7 +110,7 @@ const storyChapters = [
       },
       {
         title: "Spuštění a podpora",
-        text: "web jde naostro, a zůstávám k dispozici na úpravy i drobnou podporu potom.",
+        text: "výsledek jde naostro a zůstávám k dispozici na úpravy i drobnou podporu potom.",
       },
     ],
   },
@@ -101,6 +127,7 @@ export function Experience() {
   const [activeProcessStep, setActiveProcessStep] = useState(0);
   const [previewProcessStep, setPreviewProcessStep] = useState<number | null>(null);
   const [selectedProcessStep, setSelectedProcessStep] = useState<number | null>(null);
+  const [message, setMessage] = useState<MessageKey>(ACTIVE_MESSAGE);
   const reducedMotion = useReducedMotion();
   useSteadyViewport();
   const visibleProcessStep =
@@ -109,6 +136,13 @@ export function Experience() {
   useEffect(() => {
     document.body.classList.add("has-immersive-home");
     return () => document.body.classList.remove("has-immersive-home");
+  }, []);
+
+  // Varianty hlavního sdělení jdou porovnat jen v náhledu, na ostré adrese parametr nic nedělá.
+  useEffect(() => {
+    if (/(^|\.)nachtigal-tomas\.cz$/.test(window.location.hostname)) return;
+    const key = new URLSearchParams(window.location.search).get("sdeleni");
+    if (isMessageKey(key)) setMessage(key);
   }, []);
 
   useEffect(() => {
@@ -284,21 +318,24 @@ export function Experience() {
           </span>
         </Link>
         <nav aria-label="Hlavní navigace">
-          <a href="#uvod">Úvod</a>
           <a href="#projekty">Projekty</a>
-          <a href="#kontakt">Kontakt</a>
+          <Link href="/sluzby">Služby</Link>
           <Link href="/cv">CV</Link>
-          <a href="#domeny">Ostatní</a>
           <a className="nav-demo" href={DEMO_URL} target="_blank" rel="noopener">
             {DEMO_LABEL} <span aria-hidden="true">↗</span>
           </a>
+          <Link className="nav-lead" href="/poptavka" data-misto="hlavicka">
+            Napsat poptávku
+          </Link>
         </nav>
+        <Link className="header-write" href="/poptavka" data-misto="hlavicka_mobil">
+          Napsat
+        </Link>
         <MobileMenu
           items={[
-            { label: "Úvod", href: "#uvod" },
-            { label: "Postup", href: "#postup" },
             { label: "Projekty", href: "#projekty" },
-            { label: "Ostatní", href: "#domeny" },
+            { label: "Služby", href: "/sluzby" },
+            { label: "Postup", href: "#postup" },
             { label: "Kontakt", href: "#kontakt" },
             { label: "Profesní CV", href: "/cv" },
             { label: DEMO_LABEL, href: DEMO_URL, external: true },
@@ -384,11 +421,41 @@ export function Experience() {
               ) : (
                 <div className="chapter__copy">
                   {index === 0 ? (
-                    <h1 id={`chapter-${index + 1}`}>{chapter.title}</h1>
+                    <>
+                      <h1 id="chapter-1">{MESSAGES[message].title}</h1>
+                      <p>{MESSAGES[message].body}</p>
+                      <div className="hero-actions">
+                        <Link className="button-primary" href="/poptavka" data-misto="uvod">
+                          Popsat, co řešíte
+                        </Link>
+                        <a className="button-quiet" href="#projekty">
+                          Vidět projekty
+                        </a>
+                      </div>
+                      <ul className="hero-facts" aria-label="Z vlastních projektů">
+                        {HERO_FACTS.map((fact) => (
+                          <li key={fact.href}>
+                            <Link href={fact.href}>
+                              <strong>{fact.value}</strong>
+                              <span>{fact.label}</span>
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
                   ) : (
-                    <h2 id={`chapter-${index + 1}`}>{chapter.title}</h2>
+                    <>
+                      <h2 id={`chapter-${index + 1}`}>{chapter.title}</h2>
+                      <p>{chapter.body}</p>
+                      <ul className="chapter-links">
+                        {chapter.links?.map((link) => (
+                          <li key={link.href}>
+                            <Link href={link.href}>{link.label}</Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </>
                   )}
-                  {chapter.body && <p>{chapter.body}</p>}
                 </div>
               )}
             </section>
@@ -396,7 +463,7 @@ export function Experience() {
         </div>
 
         <FallbackProjectGrid />
-        <DomainOffer />
+        <DemoStrip />
         {showPortfolioChat && <PortfolioChat />}
 
         <section
@@ -410,9 +477,18 @@ export function Experience() {
               <h2 id="chapter-contact" data-kinetic-heading>
                 <span data-heading-line>Ozvěte se.</span>
               </h2>
-              <p>Napište mi, co řešíte, a probereme možnosti.</p>
+              <p>
+                Stačí pár vět o tom, co řešíte. Přesné zadání ani rozpočet předem nepotřebujete.
+              </p>
             </div>
             <div className="contact-actions">
+              {CONTACT_TYPES.map((type) => (
+                <Link className="contact-lead" href={`/poptavka?typ=${type}`} data-misto="kontakt" key={type}>
+                  <small>Poptávka</small>
+                  <strong>{LEAD_TYPES[type].label}</strong>
+                  <i aria-hidden>→</i>
+                </Link>
+              ))}
               <a href="mailto:spoluprace@nachtigal-tomas.cz">
                 <small>Napsat e-mail</small>
                 <strong>spoluprace@nachtigal-tomas.cz</strong>
@@ -426,12 +502,14 @@ export function Experience() {
             </div>
           </div>
         </section>
+
+        <DomainOffer />
       </main>
 
       <footer className="site-footer">
         <div className="site-footer__identity">
           <strong>Tomáš Nachtigal</strong>
-          <small>IČO 17739675 · © 2026</small>
+          <small>IČO 17739675 · © 2027</small>
         </div>
         <nav className="site-footer__social" aria-label="Sociální sítě">
           <a href="https://www.instagram.com/naftos/" target="_blank" rel="noopener noreferrer">
@@ -443,6 +521,8 @@ export function Experience() {
         </nav>
         <nav className="site-footer__legal" aria-label="Služby a právní informace">
           <Link href="/sluzby">Služby</Link>
+          <Link href="/projekty">Projekty</Link>
+          <Link href="/znalosti">Znalosti</Link>
           <Link href="/ochrana-osobnich-udaju">Ochrana osobních údajů</Link>
           <Link href="/cookies">Cookies</Link>
           <CookieSettingsButton />

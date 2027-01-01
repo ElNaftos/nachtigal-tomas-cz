@@ -1,19 +1,29 @@
 /** Typy poptávky a jejich texty. Klíč `typ` používá adresa /poptavka?typ=… i závěr interaktivní ukázky. */
 export const LEAD_TYPES = {
   web: {
-    label: "Chci podobný web",
-    subject: "Chci podobný web",
+    label: "Web nebo e-shop",
+    subject: "Poptávka: web nebo e-shop",
     hint: "Co má web dělat, pro koho je a jestli už nějaký máte.",
   },
+  nastroj: {
+    label: "Aplikace nebo interní nástroj",
+    subject: "Poptávka: aplikace nebo nástroj",
+    hint: "Co dnes řešíte v tabulkách, na papíře nebo ručně a kdo s tím pracuje.",
+  },
+  automatizace: {
+    label: "Automatizace práce",
+    subject: "Poptávka: automatizace",
+    hint: "Který úkol se pořád opakuje, jak často a v jakých programech.",
+  },
   ai: {
-    label: "Chci se to naučit s AI",
+    label: "Naučit se to s AI",
     subject: "Konzultace: chci se to naučit s AI",
     hint: "Na čem chcete pracovat a jaké máte s AI dosavadní zkušenosti.",
   },
   jine: {
-    label: "Něco jiného",
+    label: "Něco jiného, nebo ještě nevím",
     subject: "Poptávka z webu",
-    hint: "Popište, co řešíte.",
+    hint: "Popište vlastními slovy, co řešíte. Přesné zadání nepotřebujete.",
   },
 } as const;
 

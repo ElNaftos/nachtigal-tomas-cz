@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import Link from "next/link";
 import { CvScrollMotion } from "@/components/CvScrollMotion";
 import { MobileMenu } from "@/components/MobileMenu";
@@ -11,6 +12,13 @@ export const metadata: Metadata = {
   description:
     "Profesní profil Tomáše Nachtigala. Zkušenosti z obchodu, vedení provozu, e-commerce a tvorby digitálních produktů. CV ke stažení.",
   alternates: { canonical: "/cv" },
+  openGraph: {
+    title: "Tomáš Nachtigal — profesní profil a CV",
+    description: "Zkušenosti z obchodu, vedení provozu, e-commerce a tvorby digitálních produktů.",
+    url: "/cv",
+    type: "website",
+    images: OG_IMAGES,
+  },
 };
 
 const journey = [

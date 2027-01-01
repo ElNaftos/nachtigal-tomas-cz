@@ -4,11 +4,11 @@ import { PageShell } from "@/components/seo/PageShell";
 import { IndexHeader } from "@/components/seo/IndexHeader";
 import { CardList } from "@/components/seo/CardList";
 import { Faq } from "@/components/seo/Faq";
+import { ContactCta } from "@/components/seo/ContactCta";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { servicesIndex, serviceCards } from "@/data/seo/services";
 import { globalFaq } from "@/data/seo/global-faq";
-
-const SITE_URL = "https://nachtigal-tomas.cz";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: servicesIndex.title },
@@ -80,8 +80,10 @@ export default function SluzbyPage() {
         }))}
       />
 
+      <ContactCta title="Nevíte, kam to patří?" text="Popište situaci vlastními slovy. Řeknu vám, jestli je to na web, nástroj, nebo jen malou úpravu." source="sluzby" />
+
       <div className="max-w-[760px]">
-        <Faq items={globalFaq} heading="S čím vám pomůžu" />
+        <Faq items={globalFaq} heading="Časté otázky" />
       </div>
     </PageShell>
   );

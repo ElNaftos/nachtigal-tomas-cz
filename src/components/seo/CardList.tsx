@@ -16,7 +16,7 @@ export function CardList({ cards }: { cards: LinkCard[] }) {
         <Link
           key={c.href}
           href={c.href}
-          className="group flex flex-col bg-[var(--bg)] p-8 transition-colors hover:bg-[var(--bg-elev)]"
+          className="group flex flex-col md:last:odd:col-span-2 bg-[var(--bg)] p-8 transition-colors hover:bg-[var(--bg-elev)]"
         >
           <h2 className="font-serif text-[26px] leading-tight tracking-[-0.01em] text-[var(--ink)] group-hover:text-[var(--cream)] transition-colors">
             {c.name}

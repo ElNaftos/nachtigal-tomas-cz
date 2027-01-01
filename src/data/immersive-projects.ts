@@ -11,29 +11,38 @@ export type Project = {
   accent: string;
   tags: string[];
   wideImage?: boolean;
+  /** Skupina na úvodní stránce. */
+  group: "produkt" | "web" | "dalsi";
+  /** Jeden ověřitelný údaj z veřejného webu projektu. */
+  fact?: string;
+  /** Stav, pokud projekt neběží běžným způsobem. */
+  status?: string;
+  /** Web už neběží, neodkazuje se na něj. */
+  closed?: boolean;
 };
 
 const projectOrder = [
-  "hernicentro-cz",
+  "volnost-cz",
   "mapasaun-cz",
+  "osoby-cz",
+  "spravedlnost-cz",
+  "archa",
+  "bladers-cz",
   "hrs-sanitky-cz",
   "zaduchod-cz",
   "uvernareko-cz",
+  "hernicentro-cz",
+  "safrankova-karolina-cz",
   "chytresazeni-cz",
   "rephone-cz",
   "racingblood-eu",
   "bladers-eu",
-  "bladers-cz",
-  "spravedlnost-cz",
-  "volnost-cz",
-  "osoby-cz",
-  "archa",
-  "safrankova-karolina-cz",
 ] as const;
 
 const projectCatalog: Omit<Project, "number">[] = [
   {
     slug: "hrs-sanitky-cz",
+    group: "web",
     name: "HRS Sanitky",
     url: "hrs-sanitky.cz",
     href: "https://hrs-sanitky.cz",
@@ -48,6 +57,7 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "zaduchod-cz",
+    group: "web",
     name: "ZaDůchod.cz",
     url: "zaduchod.cz",
     href: "https://www.zaduchod.cz",
@@ -62,6 +72,7 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "uvernareko-cz",
+    group: "web",
     name: "ÚvěrnaReko.cz",
     url: "uvernareko.cz",
     href: "https://www.uvernareko.cz",
@@ -76,6 +87,7 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "hernicentro-cz",
+    group: "web",
     name: "HerniCentro.cz",
     url: "hernicentro.cz",
     href: "https://hernicentro.cz",
@@ -89,6 +101,9 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "racingblood-eu",
+    group: "dalsi",
+    status: "E-shop už neběží",
+    closed: true,
     name: "Racingblood.eu",
     url: "racingblood.eu",
     href: "https://racingblood.eu",
@@ -102,6 +117,8 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "rephone-cz",
+    group: "dalsi",
+    status: "Připravuje se nová verze",
     name: "RePhone.cz",
     url: "rephone.cz",
     href: "https://rephone.cz",
@@ -115,6 +132,8 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "bladers-cz",
+    group: "produkt",
+    fact: "114 000+ karet v katalogu",
     name: "Bladers.cz",
     url: "bladers.cz",
     href: "https://bladers.cz",
@@ -128,19 +147,22 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "mapasaun-cz",
+    group: "produkt",
+    fact: "732 saun v Česku a na Slovensku",
     name: "MapaSaun.cz",
     url: "mapasaun.cz",
     href: "https://mapasaun.cz",
     eyebrow: "Adresář · 2025",
-    tagline: "Všechny české sauny na jedné mapě.",
+    tagline: "Sauny a wellness z celého Česka a Slovenska na jedné mapě.",
     description:
       "Datový adresář pro Česko a Slovensko s filtrováním, mapou, navigací a recenzemi.",
     image: "/projects/mapasaun.cz.webp",
     accent: "#ff9b63",
-    tags: ["Mapbox", "Supabase", "Data", "UX"],
+    tags: ["Google Maps", "Supabase", "Data", "UX"],
   },
   {
     slug: "chytresazeni-cz",
+    group: "dalsi",
     name: "ChytreSazeni.cz",
     url: "chytresazeni.cz",
     href: "https://chytresazeni.cz",
@@ -154,6 +176,7 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "bladers-eu",
+    group: "dalsi",
     name: "Bladers.eu",
     url: "bladers.eu",
     href: "https://bladers.eu",
@@ -167,24 +190,30 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "spravedlnost-cz",
+    group: "produkt",
+    fact: "100 otázek, 39 přímých odpovědí",
+    status: "Pilot",
     name: "Spravedlnost.cz",
     url: "spravedlnost.cz",
     href: "https://www.spravedlnost.cz",
-    eyebrow: "Civic tech · Pilot · 2026",
-    tagline: "Měříme procesy, ne lidi.",
+    eyebrow: "Datové médium · 2026",
+    tagline: "Odpověděl politik na to, na co se ho ptali?",
     description:
-      "Nezávislý datový projekt mapující délku a průběh úředních a soudních procesů. Pracuje s anonymizovanými zkušenostmi a staví na přehledném veřejném pohledu na fungování institucí.",
-    image: "/projects/spravedlnost.cz.webp",
+      "Nezávislé satirické médium, které čte veřejné přepisy a počítá, kolik otázek dostalo odpověď. U každého výsledku je citace, zdůvodnění a odkaz na zdroj.",
+    image: "/studie/spravedlnost-metodika.webp",
     accent: "#1d3b59",
-    tags: ["Civic tech", "Data", "Anonymní průzkumy", "Veřejná správa"],
+    tags: ["Data", "Jazykový model", "Veřejné přepisy", "Otevřená data"],
+    wideImage: true,
   },
   {
     slug: "volnost-cz",
+    group: "produkt",
+    fact: "90 000+ nabídek práce na jednom místě",
     name: "Volnost.cz",
     url: "volnost.cz",
     href: "https://www.volnost.cz",
     eyebrow: "Pracovní portál · 2026",
-    tagline: "Napiš, co umíš. Práci najdeme za tebe.",
+    tagline: "Hledání práce podle toho, co člověk opravdu umí.",
     description:
       "Personalizované hledání práce, které propojuje nabídky z českých portálů i registru Úřadu práce. Uživatel popíše své zkušenosti vlastními slovy a dostane výběr relevantních pozic bez nutnosti znát přesný název role.",
     image: "/projects/volnost.cz.webp",
@@ -193,6 +222,8 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "osoby-cz",
+    group: "produkt",
+    fact: "Rodokmen, který začíná rokem 1612",
     name: "Osoby.cz",
     url: "osoby.cz",
     href: "https://osoby.cz",
@@ -207,6 +238,8 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "archa",
+    group: "produkt",
+    fact: "32 krizových plánů bez internetu",
     name: "Archa",
     url: "elnaftos.github.io/archa",
     href: "https://elnaftos.github.io/archa/",
@@ -221,6 +254,7 @@ const projectCatalog: Omit<Project, "number">[] = [
   },
   {
     slug: "safrankova-karolina-cz",
+    group: "web",
     name: "Karolína Šafránková",
     url: "safrankova-karolina.cz",
     href: "https://www.safrankova-karolina.cz/",

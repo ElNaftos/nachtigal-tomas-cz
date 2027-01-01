@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGES } from "@/lib/og";
 import Link from "next/link";
 import styles from "../legal.module.css";
 
@@ -6,6 +7,13 @@ export const metadata: Metadata = {
   title: "Ochrana osobních údajů",
   description: "Informace o zpracování osobních údajů na webu Tomáše Nachtigala.",
   alternates: { canonical: "/ochrana-osobnich-udaju" },
+  openGraph: {
+    title: "Ochrana osobních údajů — Tomáš Nachtigal",
+    description: "Informace o zpracování osobních údajů na webu Tomáše Nachtigala.",
+    url: "/ochrana-osobnich-udaju",
+    type: "website",
+    images: OG_IMAGES,
+  },
 };
 
 export default function PrivacyPage() {

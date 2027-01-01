@@ -3,19 +3,19 @@ import type { FaqItem } from "./types";
 /** Globální FAQ blok pro stránku /sluzby. */
 export const globalFaq: FaqItem[] = [
   {
-    q: "S čím mi můžeš pomoct?",
-    a: "Nejčastěji s tvorbou webu, úpravou e-shopu, Shoptetem, texty, strukturou webu, základním SEO, GEO optimalizací a jednoduchými AI automatizacemi.",
+    q: "S čím mi můžete pomoct?",
+    a: "Nejčastěji s webem, e-shopem, webovou aplikací, interním nástrojem nebo automatizací opakované práce. K tomu patří struktura, texty a základní SEO.",
   },
   {
-    q: "Děláš jen nové weby, nebo i úpravy stávajících?",
+    q: "Děláte jen nové weby, nebo i úpravy stávajících?",
     a: "Obojí. Někdy dává smysl vytvořit nový web. Jindy stačí upravit to, co už existuje. Záleží, v jakém stavu web je a co má plnit.",
   },
   {
-    q: "Umíš pomoct i když ještě nemám přesné zadání?",
+    q: "Umíte pomoct i když ještě nemám přesné zadání?",
     a: "Ano. Často je právě první krok to, že společně uděláme jasno v tom, co má web dělat, pro koho je a jakou strukturu potřebuje.",
   },
   {
-    q: "Pracuješ spíš jako agentura, nebo osobně?",
+    q: "Pracujete spíš jako agentura, nebo osobně?",
     a: "Osobně. Výhoda je jednodušší komunikace, rychlejší rozhodování a praktičtější přístup. Nehraju si na velkou agenturu.",
   },
   {

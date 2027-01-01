@@ -8,7 +8,7 @@ import { LeadForm } from "./LeadForm";
 import styles from "./poptavka.module.css";
 
 const title = "Poptávka";
-const description = "Napište Tomáši Nachtigalovi, co řešíte: nový web, nebo jak si vlastní nápad postavit s pomocí AI.";
+const description = "Popište, co řešíte: web, aplikaci, interní nástroj nebo opakovanou práci. Přesné zadání nepotřebujete.";
 
 export const metadata: Metadata = {
   title,
@@ -43,9 +43,18 @@ export default async function PoptavkaPage({
 
         <LeadForm
           initialType={isLeadType(typ) ? typ : "web"}
-          source={z === "demo" ? "demo" : "web"}
+          source={typeof z === "string" && /^[a-z0-9-]{1,40}$/.test(z) ? z : "web"}
           mode={deliveryMode()}
         />
+
+        <section className={styles.next}>
+          <h2>Co bude dál</h2>
+          <ol>
+            <li>Přečtu si to a ozvu se vám s otázkami.</li>
+            <li>Probereme, co má výsledek udělat.</li>
+            <li>Pošlu rozsah, termín a cenu. Teprve potom se rozhodujete.</li>
+          </ol>
+        </section>
       </div>
     </main>
   );

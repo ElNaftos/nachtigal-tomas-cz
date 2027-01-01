@@ -3,10 +3,10 @@ import { OG_IMAGES } from "@/lib/og";
 import { PageShell } from "@/components/seo/PageShell";
 import { IndexHeader } from "@/components/seo/IndexHeader";
 import { CardList } from "@/components/seo/CardList";
+import { ContactCta } from "@/components/seo/ContactCta";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { projectsIndex, caseCards } from "@/data/seo/cases";
-
-const SITE_URL = "https://nachtigal-tomas.cz";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: projectsIndex.title },
@@ -52,6 +52,7 @@ export default function ProjektyPage() {
           cta: "Detail projektu",
         }))}
       />
+      <ContactCta title="Další může být váš." text="Napište, co má projekt vyřešit a kdo ho bude používat." source="projekty" />
     </PageShell>
   );
 }

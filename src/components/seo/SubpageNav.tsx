@@ -33,29 +33,32 @@ export function SubpageNav() {
           <Link href="/znalosti" className="hover:text-[var(--cream)] transition-colors max-md:hidden">
             Znalosti
           </Link>
-          <Link
-            href="/cv"
-            className="rounded-full border border-[var(--ink)] px-4 py-2 text-[var(--ink)] transition-colors hover:border-[var(--cream)] hover:bg-[var(--cream)] hover:text-white"
-          >
+          <Link href="/cv" className="hover:text-[var(--cream)] transition-colors">
             CV
           </Link>
           <a
             href={DEMO_URL}
             target="_blank"
             rel="noopener"
-            className="whitespace-nowrap bg-[var(--cream)] px-4 py-2 text-white transition-colors hover:bg-[var(--ink)]"
+            className="whitespace-nowrap hover:text-[var(--cream)] transition-colors max-lg:hidden"
           >
             {DEMO_LABEL} <span aria-hidden="true">↗</span>
           </a>
+          <Link
+            href="/poptavka"
+            className="whitespace-nowrap bg-[var(--cream)] px-4 py-2.5 text-white transition-colors hover:bg-[var(--ink)]"
+          >
+            Napsat poptávku
+          </Link>
         </div>
         <MobileMenu
           items={[
-            { label: "Úvod", href: "/#uvod" },
-            { label: "Postup", href: "/#postup" },
+            { label: "Úvod", href: "/" },
             { label: "Projekty", href: "/#projekty" },
             { label: "Služby", href: "/sluzby" },
             { label: "Znalosti", href: "/znalosti" },
             { label: "Profesní CV", href: "/cv" },
+            { label: "Poptávka", href: "/poptavka" },
             { label: DEMO_LABEL, href: DEMO_URL, external: true },
           ]}
         />

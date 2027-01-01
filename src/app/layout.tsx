@@ -12,6 +12,7 @@ import { OG_IMAGES } from "@/lib/og";
 import { RouteTransition } from "@/components/RouteTransition";
 import "./globals.css";
 import "./immersive-home.css";
+import { SITE_URL } from "@/lib/site";
 
 const instrumentSerif = Instrument_Serif({
   variable: "--font-instrument-serif",
@@ -47,32 +48,20 @@ const geistMono = Geist_Mono({
   display: "swap",
 });
 
-const SITE_URL = "https://www.nachtigal-tomas.cz";
 const SITE_DESCRIPTION =
-  "Web musí dobře vypadat, dobře fungovat a nakonec i prodávat. Tomáš Nachtigal tvoří nové weby a redesignuje ty, které už nestačí.";
+  "Navrhuji a stavím weby, webové aplikace a automatizace pro firmy. Od problému k funkčnímu řešení. Podívejte se na projekty, které běží.";
 
 export const metadata: Metadata = {
   title: {
-    default: "Tomáš Nachtigal — tvorba webů a redesign",
+    default: "Tomáš Nachtigal — weby, aplikace a automatizace",
     template: "%s — Tomáš Nachtigal",
   },
   description: SITE_DESCRIPTION,
   metadataBase: new URL(SITE_URL),
-  alternates: {
-    canonical: "/",
-  },
   authors: [{ name: "Tomáš Nachtigal", url: SITE_URL }],
   creator: "Tomáš Nachtigal",
-  keywords: [
-    "tvorba webů",
-    "webový vývojář Písek",
-    "Next.js vývojář",
-    "datové projekty",
-    "Tomáš Nachtigal",
-    "OSVČ web developer",
-  ],
   openGraph: {
-    title: "Tomáš Nachtigal — tvorba webů a redesign",
+    title: "Tomáš Nachtigal — weby, aplikace a automatizace",
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     siteName: "Tomáš Nachtigal",
@@ -82,7 +71,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tomáš Nachtigal — tvorba webů a redesign",
+    title: "Tomáš Nachtigal — weby, aplikace a automatizace",
     description: SITE_DESCRIPTION,
     images: OG_IMAGES,
   },
@@ -262,9 +251,9 @@ const structuredData = {
       name: "Tomáš Nachtigal",
       url: SITE_URL,
       image: `${SITE_URL}/tomas.webp`,
-      jobTitle: "Tvůrce webů, e-shopů a digitálních nástrojů",
+      jobTitle: "Tvůrce webů, aplikací a automatizací",
       description:
-        "Tomáš Nachtigal navrhuje a staví weby, e-shopy, portfolio stránky a digitální nástroje pro firmy, podnikatele a nové projekty.",
+        "Tomáš Nachtigal navrhuje a staví weby, webové aplikace, automatizace a digitální nástroje pro firmy, podnikatele a nové projekty.",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Písek",
@@ -274,6 +263,10 @@ const structuredData = {
       telephone: "+420721419183",
       knowsAbout: [
         "tvorba webů",
+        "webové aplikace",
+        "automatizace firemních procesů",
+        "interní nástroje",
+        "prototypy",
         "tvorba e-shopů",
         "Shoptet",
         "SEO",
@@ -291,7 +284,7 @@ const structuredData = {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Tvorba webů, e-shopů a systémů na míru",
+          name: "Tvorba webů, webových aplikací a automatizací",
           areaServed: "CZ",
         },
       },

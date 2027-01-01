@@ -5,8 +5,7 @@ import { IndexHeader } from "@/components/seo/IndexHeader";
 import { CardList } from "@/components/seo/CardList";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { knowledgeIndex, knowledgeCards } from "@/data/seo/knowledge";
-
-const SITE_URL = "https://nachtigal-tomas.cz";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: knowledgeIndex.title },

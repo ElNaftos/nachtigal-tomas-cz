@@ -9,96 +9,121 @@ export type CaseCard = {
 
 export const caseCards: CaseCard[] = [
   {
-    slug: "hrs-sanitky-cz",
-    name: "HRS Sanitky",
-    text: "Prezentační web pro službu v oblasti zdravotní dopravy. Důraz na srozumitelnost, důvěru, klidný tón a rychlé pochopení služby.",
-  },
-  {
-    slug: "zaduchod-cz",
-    name: "ZaDůchod.cz",
-    text: "Web důchodových specialistů, který vysvětluje audit evidence z ČSSZ na reálném příkladu a kalkulačkami vede ke schůzce.",
-  },
-  {
-    slug: "uvernareko-cz",
-    name: "ÚvěrnaReko.cz",
-    text: "Web úvěrového specialisty, který přehledně vysvětluje financování bydlení, rekonstrukcí a bezúročné dotační úvěry.",
-  },
-  {
-    slug: "hernicentro-cz",
-    name: "HerniCentro.cz",
-    text: "E-shop zaměřený na herní a sběratelský sortiment. Projekt navazuje na obsahové weby a řeší propojení návštěvnosti, důvěry a nákupní cesty.",
-  },
-  {
-    slug: "racingblood-eu",
-    name: "Racingblood.eu",
-    text: "Motosport streetwear e-shop postavený na Shoptetu — od struktury a produktového obsahu po fotografie, SEO a každodenní provoz.",
-  },
-  {
-    slug: "rephone-cz",
-    name: "RePhone.cz",
-    text: "Landing page a rozsáhlý e-shop pro B2B prodej repasovaných iPhonů. Propojení nabídky, důvěry, SEO a obchodního příběhu.",
-  },
-  {
-    slug: "bladers-cz",
-    name: "Bladers.cz",
-    text: "Obsahový a komunitní web pro sběratele Beyblade, Pokémon a TCG. Projekt stojí hlavně na velké obsahové struktuře, encyklopedii, databázi, SEO a praktických nástrojích pro sběratele.",
+    slug: "volnost-cz",
+    name: "Volnost.cz",
+    text: "Pracovní portál, který řadí nabídky podle toho, co člověk umí, a u každé firmy ukáže prověrku z veřejných rejstříků.",
   },
   {
     slug: "mapasaun-cz",
     name: "MapaSaun.cz",
-    text: "Jednoduchý obsahový a mapový projekt pro hledání saun. Ukázka toho, jak se dá z obyčejného nápadu vytvořit užitečný web s potenciálem pro lokální SEO.",
-  },
-  {
-    slug: "chytresazeni-cz",
-    name: "ChytreSazeni.cz",
-    text: "Složitá kombinatorika a reálná data převedené do nástroje, který dokáže člověk používat bez studování matematické teorie.",
-  },
-  {
-    slug: "bladers-eu",
-    name: "Bladers.eu",
-    text: "Sesterský obsahový projekt zaměřený na Beyblade komunitu, přehledné informace a praktické nástroje.",
-  },
-  {
-    slug: "spravedlnost-cz",
-    name: "Spravedlnost.cz",
-    text: "Nezávislý datový projekt, který anonymně mapuje délku a průběh úředních a soudních procesů a převádí zkušenosti do srozumitelného veřejného pohledu.",
-  },
-  {
-    slug: "volnost-cz",
-    name: "Volnost.cz",
-    text: "Personalizovaný pracovní portál, který spojuje nabídky z více zdrojů a hledá vhodné pozice podle zkušeností popsaných běžným jazykem.",
+    text: "Mapa a katalog 732 saun v Česku a na Slovensku. Filtry, žebříčky a stránka pro každé místo.",
   },
   {
     slug: "osoby-cz",
     name: "Osoby.cz",
-    text: "Vlastní služba, která sestavuje rodokmeny z matrik a archivů a předává je jako interaktivní rodinný web.",
+    text: "Rodokmeny z matrik a archivů, které se dají procházet jako web. Ukázku si vyzkouší každý předem.",
+  },
+  {
+    slug: "spravedlnost-cz",
+    name: "Spravedlnost.cz",
+    text: "Datové médium, které měří jedinou věc: jestli politik odpověděl na otázku. Metodika i data jsou veřejné.",
   },
   {
     slug: "archa",
     name: "Archa",
-    text: "Krizový portál s otevřeným kódem, který vede člověka krok za krokem a funguje i bez internetu.",
+    text: "Krizový portál s otevřeným kódem. Uloží se do telefonu a provede člověka krok za krokem i bez internetu.",
+  },
+  {
+    slug: "interaktivni-ukazka",
+    name: "Interaktivní ukázka",
+    text: "Experiment: portfolio jako průlet prostorem přímo v prohlížeči. Běží i na telefonu a uvnitř Instagramu.",
+  },
+  {
+    slug: "bladers-cz",
+    name: "Bladers.cz",
+    text: "Katalog přes 114 000 sběratelských karet s cenami, filtry, vlastní sbírkou a nástroji pro komunitu.",
+  },
+  {
+    slug: "hrs-sanitky-cz",
+    name: "HRS Sanitky",
+    text: "Prezentační web pro zdravotnickou dopravu. Klidný tón, srozumitelné služby a kontakt hned po ruce.",
+  },
+  {
+    slug: "zaduchod-cz",
+    name: "ZaDůchod.cz",
+    text: "Web důchodových specialistů, který vysvětluje audit evidence z ČSSZ na příkladu a kalkulačkami vede ke schůzce.",
+  },
+  {
+    slug: "uvernareko-cz",
+    name: "ÚvěrnaReko.cz",
+    text: "Web úvěrového specialisty, který přehledně vysvětluje financování bydlení, rekonstrukcí a dotační úvěry.",
+  },
+  {
+    slug: "hernicentro-cz",
+    name: "HerniCentro.cz",
+    text: "Redesign existujícího herního e-shopu: úvodní stránka, jednotný styl a přestavěné kategorie.",
   },
   {
     slug: "safrankova-karolina-cz",
     name: "Karolína Šafránková",
-    text: "Osobní portfolio pro českou herečku, fotomodelku a dabérku, které propojuje role, divadlo, fotografie, dabing a profesní informace.",
+    text: "Portfolio herečky, které propojuje role, divadlo, fotografie, dabing a profesní údaje pro casting.",
+  },
+  {
+    slug: "chytresazeni-cz",
+    name: "ChytreSazeni.cz",
+    text: "Složitá kombinatorika převedená do nástroje, který se dá používat bez studování teorie.",
+  },
+  {
+    slug: "rephone-cz",
+    name: "RePhone.cz",
+    text: "Landing page a rozsáhlý e-shop s repasovanými telefony. Připravuje se nová verze.",
+  },
+  {
+    slug: "racingblood-eu",
+    name: "Racingblood.eu",
+    text: "Motosportové oblečení na Shoptetu s vlastními úpravami šablony. E-shop už neběží, práce na něm zůstává ukázkou.",
+  },
+  {
+    slug: "bladers-eu",
+    name: "Bladers.eu",
+    text: "Sesterský obsahový projekt pro Beyblade komunitu: slovník, průvodce a blog.",
   },
 ];
 
 export const projectsIndex = {
   slug: "projekty",
-  title: "Projekty | Tomáš Nachtigal",
+  title: "Projekty: weby, aplikace a nástroje | Tomáš Nachtigal",
   description:
-    "Vybrané weby, e-shopy a digitální projekty, na kterých pracoval Tomáš Nachtigal. Praktické ukázky tvorby webů, obsahu, struktury a online nástrojů.",
+    "Vlastní produkty i weby pro firmy. U každého projektu najdete, jaký problém řešil, jak vznikal, co bylo těžké a co z toho je.",
   h1: "Projekty",
   lead: [
-    "Tady jsou vybrané projekty, na kterých jsem pracoval nebo které sám rozvíjím.",
-    "Nejsou to jen odkazy do portfolia. Každý projekt ukazuje trochu jiný typ práce: někde šlo hlavně o obsah, jinde o e-shop, komunitu, strukturu webu, SEO, nebo nápad převedený do použitelné online podoby.",
-    "U webů mě zajímá hlavně to, jestli dávají smysl. Jestli člověk rychle pochopí, o co jde. Jestli se v nich neztratí. A jestli mají šanci dlouhodobě růst.",
+    "Část jsou vlastní produkty, které sám vymýšlím, stavím a provozuji. Část jsou weby pro firmy a lidi.",
+    "U těch větších najdete celý příběh: problém, nápad, postup, překážky a výsledek. Většinu si můžete rovnou otevřít a vyzkoušet.",
   ],
 } as const;
 
 export const cases: DetailPage[] = [
+  {
+    slug: "interaktivni-ukazka",
+    title: "Interaktivní ukázka: portfolio jako průlet prostorem | Případová studie",
+    description:
+      "Jak vzniklo 3D portfolio, které běží přímo v prohlížeči, na telefonu i uvnitř Instagramu. Postup, překážky a co z toho jde použít.",
+    h1: "Interaktivní ukázka: portfolio, kterým se dá proletět",
+    crumb: "Interaktivní ukázka",
+    lead: [
+      "Experiment na vlastním portfoliu. Projekty nejsou obrázky vedle sebe, ale místa v jednom prostoru, kterým projedete posouváním.",
+    ],
+    // Obsah studie je v studies.ts
+    blocks: [],
+    related: {
+      heading: "Související služby",
+      links: [
+        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
+        { label: "Prototyp a první verze", href: "/sluzby/prototyp-mvp" },
+        { label: "Webové aplikace", href: "/sluzby/webove-aplikace" },
+      ],
+    },
+  },
   {
     slug: "bladers-cz",
     title: "Bladers.cz | Obsahový web pro Beyblade a sběratele",
@@ -145,7 +170,7 @@ export const cases: DetailPage[] = [
       links: [
         { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
         { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
-        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
+        { label: "Automatizace a AI", href: "/sluzby/ai-automatizace" },
         { label: "Tvorba e-shopů", href: "/sluzby/tvorba-eshopu" },
       ],
     },
@@ -281,7 +306,7 @@ export const cases: DetailPage[] = [
       heading: "Související služby",
       links: [
         { label: "Tvorba e-shopů", href: "/sluzby/tvorba-eshopu" },
-        { label: "Shoptet úpravy", href: "/sluzby/shoptet-upravy" },
+        { label: "Úpravy Shoptetu", href: "/sluzby/shoptet-upravy" },
         { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
         { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
       ],
@@ -289,51 +314,22 @@ export const cases: DetailPage[] = [
   },
   {
     slug: "mapasaun-cz",
-    title: "MapaSaun.cz | Lokální obsahový a mapový projekt",
+    title: "MapaSaun.cz: mapa a katalog saun | Případová studie",
     description:
-      "Případová studie projektu MapaSaun.cz. Jednoduchý mapový a obsahový web pro hledání saun s potenciálem pro lokální SEO.",
-    h1: "MapaSaun.cz – databázový katalog saun a wellness míst",
+      "Jak vznikl katalog 732 saun v Česku a na Slovensku: data, mapa, filtry, žebříčky a co bylo na projektu těžké.",
+    h1: "MapaSaun.cz: stovky saun na jedné mapě",
     crumb: "MapaSaun.cz",
     lead: [
-      "MapaSaun.cz je mapový a databázový projekt pro hledání saun a wellness míst v Česku a na Slovensku.",
-      "Základem je napojení na mapové podklady, rozsáhlá databáze míst, práce s aktuálními údaji, hodnocením a recenzemi. Uživatel může sauny procházet podle lokality, kraje, hodnocení, typu nebo atmosféry a rychle si porovnat základní informace před návštěvou.",
-      "Projekt aktuálně pracuje se stovkami míst a více než půl milionem recenzí. Součástí jsou také žebříčky, tematické výběry a detailní stránky jednotlivých saun připravené pro lokální SEO i GEO.",
+      "Katalog saun a wellness míst v Česku a na Slovensku. Mapa, filtry, žebříčky a stránka pro každé místo.",
     ],
-    blocks: [
-      { kind: "h2", text: "Co jsem řešil" },
-      {
-        kind: "ul",
-        items: [
-          "napojení na Google Maps a mapové zobrazení",
-          "návrh databáze saun a wellness míst",
-          "práci s aktuálními údaji a pravidelnou aktualizací",
-          "hodnocení, recenze a řazení míst",
-          "žebříčky nejlépe hodnocených saun",
-          "filtrování podle lokality, kraje a typu",
-          "brandovou identitu a vizuální směr",
-          "lokální SEO a strukturu detailních stránek",
-          "GEO pro vyhledávání prostřednictvím AI nástrojů",
-          "efektivní správu a rozšiřování databáze",
-          "možnost přidávání nových míst",
-          "obsahové výběry podle atmosféry a prostředí",
-        ],
-      },
-      { kind: "h2", text: "Co projekt ukazuje" },
-      {
-        kind: "p",
-        text: "MapaSaun.cz ukazuje, jak lze spojit mapy, databázi, recenze, obsah a vyhledávání do jednoho praktického nástroje.",
-      },
-      {
-        kind: "p",
-        text: "Projekt není postavený jen na množství míst, ale hlavně na tom, aby byla data přehledná, aktuální a skutečně použitelná. Zároveň ukazuje práci s lokálním SEO, GEO a strukturou webu, která umožňuje dlouhodobě rozšiřovat obsah i organickou návštěvnost.",
-      },
-    ],
+    // Obsah studie je v studies.ts
+    blocks: [],
     related: {
       heading: "Související služby",
       links: [
-        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
+        { label: "Webové aplikace", href: "/sluzby/webove-aplikace" },
         { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
-        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
+        { label: "Automatizace a AI", href: "/sluzby/ai-automatizace" },
       ],
     },
   },
@@ -424,7 +420,7 @@ export const cases: DetailPage[] = [
       heading: "Související služby",
       links: [
         { label: "Tvorba e-shopů", href: "/sluzby/tvorba-eshopu" },
-        { label: "Shoptet úpravy", href: "/sluzby/shoptet-upravy" },
+        { label: "Úpravy Shoptetu", href: "/sluzby/shoptet-upravy" },
         { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
       ],
     },
@@ -473,7 +469,7 @@ export const cases: DetailPage[] = [
       heading: "Související služby",
       links: [
         { label: "Tvorba e-shopů", href: "/sluzby/tvorba-eshopu" },
-        { label: "Shoptet úpravy", href: "/sluzby/shoptet-upravy" },
+        { label: "Úpravy Shoptetu", href: "/sluzby/shoptet-upravy" },
         { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
       ],
     },
@@ -521,7 +517,7 @@ export const cases: DetailPage[] = [
       heading: "Související služby",
       links: [
         { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
-        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
+        { label: "Automatizace a AI", href: "/sluzby/ai-automatizace" },
         { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
       ],
     },
@@ -572,217 +568,85 @@ export const cases: DetailPage[] = [
   },
   {
     slug: "spravedlnost-cz",
-    title: "Spravedlnost.cz | Datový projekt o fungování procesů",
+    title: "Spravedlnost.cz: odpověděl politik na otázku? | Případová studie",
     description:
-      "Případová studie Spravedlnost.cz. Nezávislý civic-tech projekt mapující délku a průběh úředních a soudních procesů pomocí anonymizovaných zkušeností.",
-    h1: "Spravedlnost.cz – datová infrastruktura pro efektivnější stát",
+      "Jak vzniklo datové médium, které čte veřejné přepisy a měří, kolik otázek dostalo odpověď. Metodika, kontrola AI a otevřená data.",
+    h1: "Spravedlnost.cz: dostal tazatel odpověď?",
     crumb: "Spravedlnost.cz",
     lead: [
-      "Spravedlnost.cz je nezávislý občanský datový projekt, který měří, kde se procesy ve veřejné správě zbytečně zpomalují a kolik času jejich neefektivita stojí.",
-      "Projekt sbírá anonymní zkušenosti občanů i zaměstnanců veřejné správy s konkrétními agendami – například se stavebním řízením, doklady, registrem vozidel nebo katastrem. Cílem není hodnotit jednotlivé úředníky ani rozdělovat úřady na dobré a špatné, ale hledat opakující se překážky, příčiny zdržení a řešení, která skutečně fungují.",
-      "Získaná data se převádějí do veřejných dashboardů, map, porovnání a benchmarků. U jednotlivých procesů se sleduje například délka vyřízení, předvídatelnost, počet výzev k doplnění, důvody zdržení nebo srozumitelnost komunikace.",
-      "Součástí projektu je také veřejná metodika, práce s mírou nejistoty a ochrana malých vzorků. Statistiky se nezveřejňují bez dostatečného počtu odpovědí, tvrdá data jsou oddělena od subjektivního hodnocení a výsledky jsou publikovány pouze anonymně a souhrnně.",
+      "Nezávislé satirické médium s jedním měřítkem. Nezkoumá, jestli má politik pravdu, ale jestli odpověděl na to, na co se ho ptali.",
     ],
-    blocks: [
-      { kind: "h2", text: "Co jsem řešil" },
-      {
-        kind: "ul",
-        items: [
-          "návrh celkové vize a fungování projektu",
-          "datový model pro zkušenosti občanů a úředníků",
-          "anonymní formuláře a ochranu osobních údajů",
-          "dashboard stavebních řízení",
-          "mapu rychlosti a předvídatelnosti úřadů",
-          "porovnávač konkrétních úředních agend",
-          "metodiku, benchmarky a připravovaný index efektivity",
-          "oddělení tvrdých dat od subjektivních hodnocení",
-          "statistickou práci s malými vzorky a nejistotou",
-          "otevřená anonymizovaná data a vlastní API",
-          "hlídač zákonných lhůt řízení",
-          "výpočty časových a finančních dopadů neefektivity",
-          "vizuální identitu, strukturu a srozumitelnou komunikaci",
-          "nástroje pro měření procesů také uvnitř firem",
-        ],
-      },
-      { kind: "h2", text: "Nástroje pro veřejnou správu" },
-      {
-        kind: "p",
-        text: "Projekt obsahuje dashboard stavebních řízení, mapu rychlosti úřadů a připravovaný porovnávač konkrétních služeb. Výsledky se mají posuzovat podle jednotlivých agend a jejich vývoje v čase, ne podle jednoho obecného pořadí celého úřadu.",
-      },
-      {
-        kind: "p",
-        text: "Součástí je také hlídač lhůt, který pomáhá občanům orientovat se v průběhu správního řízení, a otevřené datové výstupy určené pro novináře, výzkumníky, veřejnou správu i další projekty.",
-      },
-      { kind: "h2", text: "Přesah do firemních procesů" },
-      {
-        kind: "p",
-        text: "Stejný princip lze použít také ve firmách. Spravedlnost.cz proto obsahuje nástroje pro rozložení procesu na jednotlivé kroky, měření aktivní práce a čekání, hledání úzkých míst a výpočet jejich ročního finančního dopadu.",
-      },
-      {
-        kind: "p",
-        text: "Patří sem například mapa procesu, výpočet návratnosti porad, měřič schvalování faktur nebo evidence opakovaně vyžadovaných dokladů.",
-      },
-      { kind: "h2", text: "Co projekt ukazuje" },
-      {
-        kind: "p",
-        text: "Spravedlnost.cz ukazuje schopnost navrhnout digitální produkt, který propojuje veřejný zájem, databáze, metodiku, statistiku, anonymizaci a srozumitelnou vizualizaci složitých dat.",
-      },
-      {
-        kind: "p",
-        text: "Projekt nestojí na stížnostech ani hledání viníků. Staví na myšlence, že problémy lze nejdřív změřit, následně porovnat a teprve potom navrhovat konkrétní změny.",
-      },
-      {
-        kind: "p",
-        text: "Dlouhodobým cílem je vytvořit důvěryhodný zdroj dat, který pomůže občanům, úřadům, médiím i státu lépe pochopit, kde vznikají největší ztráty času, které procesy se zlepšují a která řešení mají největší dopad.",
-      },
-    ],
+    // Obsah studie je v studies.ts
+    blocks: [],
     related: {
       heading: "Související služby",
       links: [
-        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
-        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
-        { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
+        { label: "Automatizace a AI", href: "/sluzby/ai-automatizace" },
+        { label: "Interní nástroje místo Excelu", href: "/sluzby/interni-systemy" },
+        { label: "Webové aplikace", href: "/sluzby/webove-aplikace" },
       ],
     },
   },
   {
     slug: "volnost-cz",
-    title: "Volnost.cz | Personalizované hledání práce",
+    title: "Volnost.cz: hledání práce podle zkušeností | Případová studie",
     description:
-      "Případová studie Volnost.cz. Pracovní portál, který agreguje nabídky z celé ČR a pomáhá lidem najít relevantní práci podle zkušeností popsaných vlastními slovy.",
-    h1: "Volnost.cz – pracovní nabídky, které hledají za člověka",
+      "Jak vznikl pracovní portál s desítkami tisíc nabídek, hledáním podle životopisu a prověrkou firem z veřejných rejstříků.",
+    h1: "Volnost.cz: práce podle toho, co člověk umí",
     crumb: "Volnost.cz",
     lead: [
-      "Volnost.cz je pracovní portál, který mění běžné hledání podle názvu pozice na hledání podle skutečných zkušeností člověka.",
-      "Uživatel může vlastními slovy popsat, co umí, co má za sebou a jakou práci hledá. Systém projde desítky tisíc nabídek napříč českými pracovními portály i registrem Úřadu práce a vybere ty, které dávají smysl právě pro něj.",
-      "Projekt spojuje více než 82 000 nabídek z osmi zdrojů. Vedle personalizovaného hledání nabízí podrobné filtry podle lokality, oboru, platu, typu firmy, docházky nebo přímého kontaktu na zaměstnavatele.",
+      "Pracovní portál, kde se nehledá podle názvu pozice, ale podle zkušeností. A kde je u firmy vidět, co o ní říkají rejstříky.",
     ],
-    blocks: [
-      { kind: "h2", text: "Co jsem řešil" },
-      {
-        kind: "ul",
-        items: [
-          "návrh konceptu personalizovaného hledání práce",
-          "agregaci pracovních nabídek z více českých zdrojů",
-          "vyhledávání podle zkušeností popsaných běžným jazykem",
-          "řazení a doporučování relevantních pozic",
-          "filtry podle místa, oboru, platu, firmy a způsobu docházky",
-          "odlišení nabídek s přímým kontaktem a bez personálních agentur",
-          "uživatelský profil pro přesnější osobní shodu",
-          "srozumitelné rozhraní bez nutnosti registrace pro první hledání",
-          "responzivní podobu pro mobilní zařízení",
-          "vizuální identitu a jasnou komunikaci hodnoty produktu",
-        ],
-      },
-      { kind: "h2", text: "Co projekt ukazuje" },
-      {
-        kind: "p",
-        text: "Volnost.cz ukazuje, jak lze velké množství roztříštěných dat převést do služby, která člověka nezatěžuje složitým nastavováním a rychle ho dovede k relevantním výsledkům.",
-      },
-      {
-        kind: "p",
-        text: "Projekt propojuje datovou agregaci, personalizaci, vyhledávání a produktový design. Místo dalšího katalogu pracovních pozic vzniká nástroj, který vychází z toho, co člověk opravdu umí a jak chce pracovat.",
-      },
-    ],
+    // Obsah studie je v studies.ts
+    blocks: [],
     related: {
       heading: "Související služby",
       links: [
-        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
-        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
-        { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
+        { label: "Automatizace a AI", href: "/sluzby/ai-automatizace" },
+        { label: "Webové aplikace", href: "/sluzby/webove-aplikace" },
+        { label: "Prototyp a první verze", href: "/sluzby/prototyp-mvp" },
       ],
     },
   },
   {
     slug: "osoby-cz",
-    title: "Osoby.cz | Rodokmeny na zakázku z matrik a archivů",
+    title: "Osoby.cz: rodokmen, který se dá procházet | Případová studie",
     description:
-      "Případová studie Osoby.cz. Vlastní služba, která sestavuje rodokmeny z archivních záznamů a ukazuje je jako interaktivní web s vějířem předků, mapou a časovou osou.",
-    h1: "Osoby.cz – rodokmen, který se dá procházet",
+      "Jak z pátrání po vlastní rodině vznikla služba: rodokmeny z matrik jako interaktivní web s vějířem předků, mapou a časovou osou.",
+    h1: "Osoby.cz: rodokmen, který se dá procházet",
     crumb: "Osoby.cz",
     lead: [
-      "Osoby.cz je moje vlastní služba. Sestavuji na ní rodokmeny z archivních záznamů a předávám je v podobě, kterou si rodina může opravdu projít.",
-      "Vyrostla z pátrání po mé rodině. Dohledal jsem 156 osob v jedenácti generacích, první zápis je z roku 1612 a cesta vedla až do Chicaga.",
-      "Kdo o rodokmenu teprve přemýšlí, nemusí si nic představovat. Na webu si projde ukázkový rodokmen smyšlené rodiny Novákových se vším, co k němu patří.",
+      "Vlastní služba, která sestavuje rodokmeny z archivních zápisů a předává je tak, aby si je rodina opravdu prošla.",
     ],
-    blocks: [
-      { kind: "h2", text: "Co jsem řešil" },
-      {
-        kind: "ul",
-        items: [
-          "koncept služby, texty a vizuální identitu",
-          "úvod, který návštěvníka provede časem na rodinných fotografiích",
-          "interaktivní ukázku s vějířem předků a stromem",
-          "mapu, časovou osu, rodinné album a přepisy dokumentů",
-          "Fotodetektiva, který s pomocí AI hledá stopy na starých fotografiích",
-          "srozumitelný ceník a cestu k nezávazné konzultaci",
-          "českou a anglickou verzi",
-          "responzivní podobu pro mobilní zařízení",
-        ],
-      },
-      { kind: "h2", text: "Co projekt ukazuje" },
-      {
-        kind: "p",
-        text: "Osoby.cz ukazuje, jak ze složitého tématu udělat službu, které člověk rozumí během chvilky. Místo popisu výsledku si ho rovnou vyzkouší.",
-      },
-      {
-        kind: "p",
-        text: "Projekt spojuje vlastní řemeslo, práci s historickými daty a produktový design od prvního nápadu až po poptávku.",
-      },
-    ],
+    // Obsah studie je v studies.ts
+    blocks: [],
     related: {
       heading: "Související služby",
       links: [
+        { label: "Prototyp a první verze", href: "/sluzby/prototyp-mvp" },
         { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
-        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
-        { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
+        { label: "Automatizace a AI", href: "/sluzby/ai-automatizace" },
       ],
     },
   },
   {
     slug: "archa",
-    title: "Archa | Krizový portál, který funguje bez internetu",
+    title: "Archa: krizový portál bez internetu | Případová studie",
     description:
-      "Případová studie projektu Archa. Český krizový portál s otevřeným kódem: plány krok za krokem, rádio, mapa a návody dostupné i bez internetu.",
-    h1: "Archa – co dělat v nouzi, i když nejde internet",
+      "Jak vznikl český krizový portál s otevřeným kódem. Uloží se do telefonu a krok za krokem vede člověka i bez signálu.",
+    h1: "Archa: co dělat v nouzi, i když nejde internet",
     crumb: "Archa",
     lead: [
-      "Archa je český krizový portál pro výpadek proudu, sítě nebo horší situace. Uložíte si ji do telefonu či počítače, dokud internet jede, a potom ji otevřete i bez něj.",
-      "Na úvodu je jediná otázka: Co se děje? Osm velkých tlačítek pak vede člověka krok za krokem, česky a na přání i nahlas.",
-      "Je zdarma, bez přihlášení a s otevřeným kódem. Rodinné kontakty zůstávají jen v prohlížeči a nikam se neposílají.",
+      "Krizový portál, který si uložíte do telefonu, dokud internet jede. Potom funguje i bez něj.",
     ],
-    blocks: [
-      { kind: "h2", text: "Co jsem řešil" },
-      {
-        kind: "ul",
-        items: [
-          "ovládání, které zvládne i člověk ve stresu",
-          "32 krizových plánů rozdělených do jednoduchých kroků",
-          "uložení celého portálu do zařízení, asi 150 MB",
-          "čtení nahlas v češtině bez připojení",
-          "frekvence rádia podle obce",
-          "mapu Česka, která funguje bez signálu",
-          "17 návodů na opravy a vybrané články z Wikipedie",
-          "větší písmo, tmavý režim a verzi pro tisk",
-          "rozšířenou verzi do počítače s celou českou Wikipedií",
-        ],
-      },
-      { kind: "h2", text: "Co projekt ukazuje" },
-      {
-        kind: "p",
-        text: "Archa ukazuje, že web nemusí skončit ve chvíli, kdy vypadne připojení. Velké množství informací drží pohromadě tak, aby se v nich člověk neztratil, když na tom opravdu záleží.",
-      },
-      {
-        kind: "p",
-        text: "Nenahrazuje záchranáře, lékaře ani pokyny úřadů. Zdravotní rady vycházejí z veřejných zdrojů uvedených u každého návodu.",
-      },
-    ],
+    // Obsah studie je v studies.ts
+    blocks: [],
     related: {
       heading: "Související služby",
       links: [
-        { label: "Tvorba webů", href: "/sluzby/tvorba-webu" },
-        { label: "AI automatizace", href: "/sluzby/ai-automatizace" },
-        { label: "SEO a GEO optimalizace", href: "/sluzby/seo-geo-optimalizace" },
+        { label: "Webové aplikace", href: "/sluzby/webove-aplikace" },
+        { label: "Prototyp a první verze", href: "/sluzby/prototyp-mvp" },
+        { label: "Interní nástroje místo Excelu", href: "/sluzby/interni-systemy" },
       ],
     },
   },

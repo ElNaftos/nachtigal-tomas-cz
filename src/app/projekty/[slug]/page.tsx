@@ -3,10 +3,12 @@ import { OG_IMAGES } from "@/lib/og";
 import { notFound } from "next/navigation";
 import { PageShell } from "@/components/seo/PageShell";
 import { DetailView } from "@/components/seo/DetailView";
+import { StudyView } from "@/components/seo/StudyView";
 import { cases } from "@/data/seo/cases";
+import { studies } from "@/data/seo/studies";
+import { DEMO_URL } from "@/lib/demo";
 import { getProject } from "@/data/immersive-projects";
-
-const SITE_URL = "https://nachtigal-tomas.cz";
+import { SITE_URL } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -66,14 +68,32 @@ export default async function ProjectDetailPage({
     },
   };
 
+  const crumbs = [
+    { label: "Domů", href: "/" },
+    { label: "Projekty", href: "/projekty" },
+    { label: study.crumb, href: `/projekty/${study.slug}` },
+  ];
+
+  const detail = studies[study.slug];
+  if (detail) {
+    return (
+      <PageShell crumbs={crumbs} width="wide">
+        <StudyView
+          page={study}
+          study={detail}
+          jsonLd={creativeWorkLd}
+          live={
+            project
+              ? { href: project.href, label: `Otevřít ${project.name}` }
+              : { href: DEMO_URL, label: "Otevřít ukázku" }
+          }
+        />
+      </PageShell>
+    );
+  }
+
   return (
-    <PageShell
-      crumbs={[
-        { label: "Domů", href: "/" },
-        { label: "Projekty", href: "/projekty" },
-        { label: study.crumb, href: `/projekty/${study.slug}` },
-      ]}
-    >
+    <PageShell crumbs={crumbs}>
       <DetailView
         page={study}
         label="Případová studie"
@@ -88,7 +108,7 @@ export default async function ProjectDetailPage({
             : undefined
         }
         externalCta={
-          project
+          project && !project.closed
             ? {
                 href: project.href,
                 label: `Navštívit ${project.name}`,

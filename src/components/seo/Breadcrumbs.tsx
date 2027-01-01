@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { JsonLd } from "./JsonLd";
-
-const SITE_URL = "https://nachtigal-tomas.cz";
+import { SITE_URL } from "@/lib/site";
 
 export type Crumb = { label: string; href: string };
 

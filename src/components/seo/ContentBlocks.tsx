@@ -51,6 +51,17 @@ export function ContentBlocks({ blocks }: { blocks: ContentBlock[] }) {
                 ))}
               </ul>
             );
+          case "steps":
+            return (
+              <ol key={i} className="study-steps">
+                {b.items.map((step) => (
+                  <li key={step.title}>
+                    <h3>{step.title}</h3>
+                    <p>{step.text}</p>
+                  </li>
+                ))}
+              </ol>
+            );
           case "pre":
             return (
               <pre

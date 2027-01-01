@@ -187,8 +187,19 @@
   transform-origin: left;
 }
 
-/* Ukázka webu: jediná plná položka navigace. */
+/* Poptávka: jediná plná položka navigace. Ukázka je vedle ní obrysem. */
 .immersive-home .site-header > nav a.nav-demo {
+  padding: 0.56rem 0.8rem;
+  margin-block: -0.62rem;
+  border: 1px solid var(--ink);
+  white-space: nowrap;
+}
+
+.immersive-home .header-write {
+  display: none;
+}
+
+.immersive-home .site-header > nav a.nav-lead {
   padding: 0.62rem 0.85rem;
   margin-block: -0.62rem;
   background: var(--accent);
@@ -197,17 +208,21 @@
   transition: background 180ms ease;
 }
 
-.immersive-home .site-header > nav a.nav-demo::after {
+.immersive-home .site-header > nav a.nav-demo::after,
+.immersive-home .site-header > nav a.nav-lead::after {
   display: none;
 }
 
 .immersive-home .site-header > nav a.nav-demo:hover,
-.immersive-home .site-header > nav a.nav-demo:focus-visible {
+.immersive-home .site-header > nav a.nav-demo:focus-visible,
+.immersive-home .site-header > nav a.nav-lead:hover,
+.immersive-home .site-header > nav a.nav-lead:focus-visible {
   background: var(--ink);
   color: #fff;
 }
 
-.immersive-home .site-header > nav a.nav-demo:focus-visible {
+.immersive-home .site-header > nav a.nav-demo:focus-visible,
+.immersive-home .site-header > nav a.nav-lead:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -225,9 +240,9 @@
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(236, 239, 235, 0.68) 0%,
-    rgba(236, 239, 235, 0.52) 24%,
-    rgba(236, 239, 235, 0.22) 42%,
+    rgba(236, 239, 235, 0.86) 0%,
+    rgba(236, 239, 235, 0.8) 28%,
+    rgba(236, 239, 235, 0.42) 42%,
     transparent 59%
   );
   content: "";
@@ -282,22 +297,6 @@
 
 .immersive-home .story {
   position: relative;
-}
-
-.immersive-home .story > .chapter:first-of-type .chapter__copy::after {
-  display: block;
-  width: clamp(3.5rem, 7vw, 6.5rem);
-  height: 0.38rem;
-  margin-top: clamp(2.25rem, 4vw, 3.5rem);
-  background: var(--accent);
-  content: "";
-  transform: scaleX(0.34);
-  transform-origin: left;
-  transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1) 180ms;
-}
-
-.immersive-home .story > .chapter:first-of-type[data-active="true"] .chapter__copy::after {
-  transform: scaleX(1);
 }
 
 .immersive-home .chapter {
@@ -389,11 +388,122 @@
 }
 
 .immersive-home .chapter__copy > p {
-  max-width: 40rem;
+  max-width: 35rem;
   margin: 0;
   font-size: var(--type-body);
   line-height: 1.58;
   letter-spacing: -0.01em;
+}
+
+/* Tlačítka a doplňky úvodu */
+.immersive-home .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.immersive-home .button-primary,
+.immersive-home .button-quiet {
+  display: inline-flex;
+  min-height: 3.25rem;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--accent);
+  padding: 0 1.35rem;
+  font-size: var(--type-body);
+  font-weight: 560;
+  letter-spacing: -0.015em;
+  transition:
+    background 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.immersive-home .button-primary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.immersive-home .button-quiet {
+  border-color: currentColor;
+}
+
+.immersive-home .button-primary:hover {
+  border-color: var(--accent-deep);
+  background: var(--accent-deep);
+}
+
+.immersive-home .button-quiet:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.immersive-home .hero-actions a:focus-visible,
+.immersive-home .hero-facts a:focus-visible,
+.immersive-home .chapter-links a:focus-visible,
+.immersive-home .demo-strip a:focus-visible,
+.immersive-home .header-write:focus-visible,
+.immersive-home .project-rows a:focus-visible,
+.immersive-home .project-invite:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.immersive-home .hero-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem clamp(1.25rem, 2.4vw, 2.5rem);
+  margin: clamp(1.75rem, 3.5vw, 2.75rem) 0 0;
+  border-top: 1px solid var(--line);
+  padding: 1rem 0 0;
+  list-style: none;
+}
+
+.immersive-home .hero-facts a {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.immersive-home .hero-facts strong {
+  white-space: nowrap;
+  font-size: 1.35rem;
+  font-weight: 620;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.immersive-home .hero-facts span {
+  color: var(--ink-soft);
+  font-size: var(--type-small);
+}
+
+.immersive-home .hero-facts a:hover strong {
+  color: var(--accent);
+}
+
+.immersive-home .chapter-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.5rem;
+  margin: 1.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.immersive-home .chapter-links a {
+  display: inline-block;
+  padding-block: 0.45rem;
+  font-size: var(--type-label);
+  font-weight: 560;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
+}
+
+.immersive-home .chapter-links a:hover {
+  color: var(--accent);
 }
 
 .immersive-home .process-list {
@@ -567,6 +677,11 @@
     color 180ms ease;
 }
 
+.immersive-home .contact-actions a.contact-lead strong {
+  font-size: clamp(1.35rem, 2.3vw, 2.1rem);
+  letter-spacing: -0.035em;
+}
+
 .immersive-home .contact-actions a small {
   color: #9daaa3;
   font-family: var(--font-geist-mono), monospace;
@@ -727,6 +842,226 @@
   color: inherit;
 }
 
+.immersive-home .project-card__topline span + span {
+  color: #e9b3a6;
+}
+
+.immersive-home .project-card > a > p.project-card__fact {
+  margin-top: 0.9rem;
+  color: #fff;
+  font-weight: 560;
+}
+
+.immersive-home .project-archive__sub {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem clamp(1rem, 3vw, 3rem);
+  align-items: end;
+  width: min(100%, 88rem);
+  margin: clamp(4.5rem, 8vw, 8rem) auto clamp(1.75rem, 3vw, 2.75rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  padding-top: 1.2rem;
+}
+
+.immersive-home .project-archive__sub h3 {
+  margin: 0;
+  font-size: var(--type-project-title);
+  font-weight: 620;
+  letter-spacing: -0.05em;
+  line-height: 0.96;
+}
+
+.immersive-home .project-archive__sub p {
+  margin: 0;
+  color: #aab1ac;
+  font-size: var(--type-body);
+  line-height: 1.5;
+}
+
+.immersive-home .project-grid--small {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(2rem, 3.5vw, 3.5rem) clamp(1rem, 2vw, 2rem);
+}
+
+.immersive-home .project-grid--small .project-card:nth-child(even) {
+  margin-top: 0;
+}
+
+.immersive-home .project-grid--small .project-card__image,
+.immersive-home .project-grid--small .project-card[data-wide-image="true"] .project-card__image {
+  aspect-ratio: 16 / 10;
+}
+
+.immersive-home .project-grid--small .project-card h3 {
+  margin-top: 0.9rem;
+  font-size: var(--type-card-title);
+}
+
+.immersive-home .project-invite {
+  display: flex;
+  min-height: 14rem;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: start;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  background: var(--accent);
+  padding: 1.4rem;
+  color: #fff;
+  transition: background 180ms ease;
+}
+
+.immersive-home .project-invite:hover {
+  background: var(--accent-deep);
+}
+
+.immersive-home .project-invite strong {
+  max-width: 8ch;
+  font-size: var(--type-project-title);
+  font-weight: 620;
+  letter-spacing: -0.055em;
+  line-height: 0.92;
+}
+
+.immersive-home .project-invite span {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.immersive-home .project-rows {
+  width: min(100%, 88rem);
+  margin: clamp(3.5rem, 6vw, 6rem) auto 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 0;
+  list-style: none;
+}
+
+.immersive-home .project-rows li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  scroll-margin-top: 6rem;
+}
+
+.immersive-home .project-rows a {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.7fr) minmax(0, 1.4fr) auto;
+  gap: 0.3rem 1.5rem;
+  align-items: baseline;
+  padding: 1.15rem 0;
+}
+
+.immersive-home .project-rows strong {
+  font-size: var(--type-card-title);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.immersive-home .project-rows span,
+.immersive-home .project-rows small {
+  color: #aab1ac;
+  font-size: var(--type-card-body);
+}
+
+.immersive-home .project-rows small {
+  font-size: var(--type-small);
+}
+
+.immersive-home .project-rows a:hover strong {
+  color: #e9a08f;
+}
+
+/* Smyčka bez zvuku, společná pro úvod i studie */
+.loop {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+.loop video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.loop button {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
+  min-height: 2.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(0, 0, 0, 0.55);
+  padding: 0 0.9rem;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.loop button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.immersive-home .demo-strip {
+  position: relative;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5.5rem);
+  background: #0b0b0c;
+  padding-right: var(--gutter);
+  color: #f3f4f0;
+}
+
+.immersive-home .demo-strip .loop {
+  align-self: stretch;
+}
+
+.immersive-home .demo-strip .loop video {
+  height: 100%;
+  object-fit: cover;
+}
+
+.immersive-home .demo-strip__copy {
+  padding-block: clamp(3rem, 6vw, 6rem);
+}
+
+.immersive-home .demo-strip h2 {
+  max-width: 9ch;
+  margin: 0;
+  font-size: var(--type-display);
+  font-weight: 620;
+  letter-spacing: -0.055em;
+  line-height: 0.95;
+}
+
+.immersive-home .demo-strip h2 em {
+  color: #e5836e;
+  font-family: var(--font-instrument-serif), Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.immersive-home .demo-strip p {
+  max-width: 32rem;
+  margin: 1.5rem 0 0;
+  color: #b9beba;
+  font-size: var(--type-body);
+  line-height: 1.55;
+}
+
+.immersive-home .demo-strip .button-quiet:hover {
+  color: #e5836e;
+}
+
+.immersive-home .demo-strip__more {
+  display: inline-block;
+  margin-top: 1.1rem;
+  padding-block: 0.5rem;
+  color: #b9beba;
+  font-size: var(--type-small);
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
 .immersive-home .domain-offer {
   position: relative;
   z-index: 5;
@@ -756,8 +1091,8 @@
   grid-column: 1 / -1;
   max-width: none;
   margin: 0;
-  font-size: clamp(4.5rem, 9.8vw, 10.75rem);
-  font-weight: 650;
+  font-size: clamp(2.4rem, 4.4vw, 4.6rem);
+  font-weight: 620;
   line-height: 0.79;
   letter-spacing: -0.078em;
 }
@@ -1240,10 +1575,6 @@
     padding-top: 1rem;
   }
 
-  .immersive-home .site-header > nav a:first-child {
-    display: none;
-  }
-
   .immersive-home .site-header > nav {
     gap: 0.75rem;
   }
@@ -1420,6 +1751,28 @@
     margin-top: 0;
   }
 
+  .immersive-home .project-archive__sub,
+  .immersive-home .demo-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .immersive-home .demo-strip {
+    gap: 0;
+    padding-right: 0;
+  }
+
+  .immersive-home .demo-strip__copy {
+    padding: 2.25rem var(--gutter) 3.5rem;
+  }
+
+  .immersive-home .project-grid--small {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .immersive-home .project-rows a {
+    grid-template-columns: 1fr;
+  }
+
   .immersive-home .domain-offer__heading {
     grid-template-columns: 1fr;
   }
@@ -1531,5 +1884,63 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* Telefon: první obrazovka musí obsahovat sdělení i tlačítko. */
+@media (max-width: 767px) {
+  .immersive-home .header-write {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 0.6rem;
+    background: var(--accent);
+    padding: 0 1.05rem;
+    color: #fff;
+    font-size: 0.9375rem;
+    font-weight: 560;
+  }
+
+  .immersive-home .story > .chapter:first-of-type {
+    min-height: 0;
+    /* hlavní tlačítko zůstane vidět i v nízkém okně Instagramu, nad ním je místo pro kostku */
+    padding-top: max(calc(100 * var(--svh, 1svh) - 29.5rem), 5.5rem);
+    padding-bottom: 1.75rem;
+  }
+
+  .immersive-home .hero-actions {
+    gap: 0.6rem;
+  }
+
+  .immersive-home .button-primary,
+  .immersive-home .button-quiet {
+    padding-inline: 1rem;
+  }
+
+  .immersive-home .hero-actions {
+    margin-top: 1.4rem;
+  }
+
+  .immersive-home .hero-facts {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    margin-top: 1.4rem;
+  }
+
+  .immersive-home .hero-facts strong {
+    font-size: 1.15rem;
+  }
+
+  .immersive-home .hero-facts span {
+    font-size: 0.8125rem;
+    line-height: 1.3;
+  }
+
+  .immersive-home .project-invite {
+    min-height: 0;
+    aspect-ratio: auto;
+    gap: 2rem;
+    grid-column: 1 / -1;
   }
 }
