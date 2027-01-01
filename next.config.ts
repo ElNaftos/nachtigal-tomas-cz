@@ -52,11 +52,15 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: false,
       },
-      {
-        source: "/navrh-homepage",
-        destination: "/",
-        permanent: true,
-      },
+      // Pracovní návrhy vzhledu na webu už nejsou.
+      ...[
+        "/navrh-homepage",
+        "/navrh-custom",
+        "/navrh-lenis",
+        "/navrhy-kontakt",
+        "/navrhy-popup",
+        "/navrhy-postup",
+      ].map((source) => ({ source, destination: "/", permanent: false })),
     ];
   },
 };
