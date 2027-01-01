@@ -84,7 +84,7 @@ export default async function ProjectDetailPage({
           jsonLd={creativeWorkLd}
           live={
             project
-              ? { href: project.href, label: `Otevřít ${project.name}` }
+              ? { href: project.href, label: `Otevřít ${project.slug === "archa" ? "Archu" : project.name}` }
               : { href: DEMO_URL, label: "Otevřít ukázku" }
           }
         />
