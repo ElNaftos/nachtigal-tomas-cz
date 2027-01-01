@@ -46,6 +46,12 @@ const nextConfig: NextConfig = {
         destination: "/projekty/chytresazeni-cz",
         permanent: true,
       },
+      // Hra je z webu pryč, staré odkazy na ni vedou na úvod.
+      {
+        source: "/nuda",
+        destination: "/",
+        permanent: false,
+      },
       {
         source: "/navrh-homepage",
         destination: "/",

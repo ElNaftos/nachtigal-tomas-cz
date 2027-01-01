@@ -491,7 +491,6 @@ export function LenisExperience() {
           <br />
           Spolupráce napříč ČR.
         </p>
-        <Link href="/nuda">Nudíš se?</Link>
       </footer>
     </div>
   );

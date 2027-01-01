@@ -1251,7 +1251,7 @@
   position: relative;
   z-index: 5;
   display: grid;
-  grid-template-columns: 1.1fr 0.7fr 1.15fr auto;
+  grid-template-columns: 1.1fr 0.7fr 1.15fr;
   gap: clamp(1.5rem, 4vw, 5rem);
   align-items: start;
   padding: clamp(2rem, 4vw, 4rem) var(--gutter) 2rem;
@@ -1323,22 +1323,6 @@
 .immersive-home .site-footer__legal button:focus-visible {
   border-color: currentColor;
   outline: none;
-}
-
-.immersive-home .site-footer__bored {
-  align-self: end;
-  color: inherit;
-  font-family: var(--font-geist-mono), monospace;
-  font-size: 0.62rem;
-  letter-spacing: 0.04em;
-  opacity: 0.28;
-  text-decoration: none;
-  transition: opacity 180ms ease;
-}
-
-.immersive-home .site-footer__bored:hover,
-.immersive-home .site-footer__bored:focus-visible {
-  opacity: 0.8;
 }
 
 .immersive-home .project-detail {
@@ -1708,10 +1692,6 @@
 
   .immersive-home .site-footer__legal {
     margin-top: 0.5rem;
-  }
-
-  .immersive-home .site-footer__bored {
-    justify-self: end;
   }
 
   .immersive-home .project-detail__hero {

@@ -445,7 +445,6 @@ export function Experience() {
           <Link href="/cookies">Cookies</Link>
           <CookieSettingsButton />
         </nav>
-        <Link className="site-footer__bored" href="/nuda">Nudíš se?</Link>
       </footer>
 
       <DemoPopup />

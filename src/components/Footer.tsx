@@ -79,16 +79,10 @@ export function Footer({
           ))}
         </div>
 
-        {/* Spodní lišta — copyright + nenápadný easter egg + CV */}
+        {/* Spodní lišta — copyright + CV */}
         <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[var(--rule-soft)] py-7 font-mono text-[13px] tracking-[0.14em] uppercase text-[var(--ink-mute)]">
           <span>© 2026 Tomáš Nachtigal</span>
           <div className="flex items-center gap-5">
-            <Link
-              href="/nuda"
-              className="text-[10px] normal-case tracking-[0.06em] text-white opacity-35 transition-opacity hover:opacity-80 focus-visible:opacity-100"
-            >
-              Nudíš se?
-            </Link>
             <Link
               href="/cv"
               aria-label="Zobrazit CV"
