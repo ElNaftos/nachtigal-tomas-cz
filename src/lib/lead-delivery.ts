@@ -16,9 +16,14 @@ export function deliveryMode(): DeliveryMode {
   return process.env.RESEND_API_KEY || process.env.LEAD_WEBHOOK_URL ? "send" : "mailto";
 }
 
-/** Do logu jde jen stav, nikdy obsah poptávky. */
-const accepted = (service: string) => (response: Response) => {
-  if (!response.ok) console.error(`Doručení poptávky: ${service} vrátil ${response.status}`);
+/** Do logu jde stav a důvod odmítnutí, nikdy obsah poptávky ani celé adresy. */
+const accepted = (service: string) => async (response: Response) => {
+  if (!response.ok) {
+    const reason = (await response.text().catch(() => ""))
+      .slice(0, 400)
+      .replace(/([^\s@"(<]{1,2})[^\s@"(<]*@/g, "$1***@");
+    console.error(`Doručení poptávky: ${service} vrátil ${response.status} ${reason}`);
+  }
   return response.ok;
 };
 

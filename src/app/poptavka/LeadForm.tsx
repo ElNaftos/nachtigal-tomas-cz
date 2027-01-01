@@ -9,7 +9,7 @@ import styles from "./poptavka.module.css";
 
 type Status =
   | { state: "idle" | "sending" }
-  | { state: "error"; message: string; field?: string }
+  | { state: "error"; message: string; field?: string; href: string }
   | { state: "sent"; test: boolean }
   | { state: "mail"; href: string };
 
@@ -42,9 +42,11 @@ export function LeadForm({
     if (status.state === "sending") return;
     const data = Object.fromEntries(new FormData(event.currentTarget)) as Record<string, string>;
 
+    // Hotová zpráva do e-mailu: bez odesílání hlavní cesta, při selhání záloha.
+    const body = `${data.zprava}\n\n${data.jmeno}\n${data.email}`;
+    const href = `mailto:${LEAD_EMAIL}?subject=${encodeURIComponent(LEAD_TYPES[typ].subject)}&body=${encodeURIComponent(body)}`;
+
     if (mode === "mailto") {
-      const body = `${data.zprava}\n\n${data.jmeno}\n${data.email}`;
-      const href = `mailto:${LEAD_EMAIL}?subject=${encodeURIComponent(LEAD_TYPES[typ].subject)}&body=${encodeURIComponent(body)}`;
       track("lead_email_open", { typ, zdroj: source });
       window.location.href = href;
       setStatus({ state: "mail", href });
@@ -66,7 +68,7 @@ export function LeadForm({
       });
       const result = await response.json();
       if (!result.ok) {
-        setStatus({ state: "error", message: result.error, field: result.field });
+        setStatus({ state: "error", message: result.error, field: result.field, href });
         if (result.field) formRef.current?.querySelector<HTMLElement>(`[name="${result.field}"]`)?.focus();
         return;
       }
@@ -74,7 +76,7 @@ export function LeadForm({
       if (!result.ignored) track("generate_lead", { typ, zdroj: source });
       setStatus({ state: "sent", test: Boolean(result.test) });
     } catch {
-      setStatus({ state: "error", message: "Odeslání se nepovedlo, zkontrolujte připojení." });
+      setStatus({ state: "error", message: "Odeslání se nepovedlo, zkontrolujte připojení.", href });
     }
   };
 
@@ -138,7 +140,7 @@ export function LeadForm({
 
       {status.state === "error" ? (
         <p className={styles.error} id="poptavka-chyba" role="alert">
-          {status.message} {field ? null : <a href={`mailto:${LEAD_EMAIL}`}>Napsat e-mail</a>}
+          {status.message} {field ? null : <a href={status.href}>Poslat e-mailem</a>}
         </p>
       ) : null}
 
