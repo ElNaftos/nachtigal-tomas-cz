@@ -8,6 +8,7 @@ import { DomainOffer } from "@/components/immersive/ui/DomainOffer";
 import { PortfolioChat } from "@/components/immersive/ui/PortfolioChat";
 import { MobileMenu } from "@/components/MobileMenu";
 import { useReducedMotion } from "@/hooks/immersive/useReducedMotion";
+import { useSteadyViewport } from "@/hooks/immersive/useSteadyViewport";
 import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 import { DemoPopup } from "@/components/immersive/ui/DemoPopup";
 import { DEMO_LABEL, DEMO_URL } from "@/lib/demo";
@@ -101,6 +102,7 @@ export function Experience() {
   const [previewProcessStep, setPreviewProcessStep] = useState<number | null>(null);
   const [selectedProcessStep, setSelectedProcessStep] = useState<number | null>(null);
   const reducedMotion = useReducedMotion();
+  useSteadyViewport();
   const visibleProcessStep =
     previewProcessStep ?? selectedProcessStep ?? activeProcessStep;
 

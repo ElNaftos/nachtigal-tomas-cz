@@ -50,7 +50,7 @@
 
 .stage {
   position: relative;
-  height: 100svh;
+  height: calc(100 * var(--svh, 1svh));
   overflow: hidden;
   padding-bottom: 2.75rem;
 }

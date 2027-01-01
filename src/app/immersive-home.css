@@ -36,7 +36,7 @@
 
 .immersive-home {
   min-width: 320px;
-  min-height: 100svh;
+  min-height: calc(100 * var(--svh, 1svh));
   margin: 0;
   background: var(--paper);
   color: var(--ink);
@@ -302,10 +302,10 @@
 
 .immersive-home .chapter {
   display: grid;
-  min-height: 100svh;
+  min-height: calc(100 * var(--svh, 1svh));
   grid-template-columns: minmax(0, 46%) minmax(0, 54%);
   align-items: center;
-  padding: clamp(6.5rem, 11vh, 9rem) var(--gutter) clamp(4rem, 10vh, 7rem);
+  padding: clamp(6.5rem, calc(11 * var(--svh, 1svh)), 9rem) var(--gutter) clamp(4rem, calc(10 * var(--svh, 1svh)), 7rem);
 }
 
 .immersive-home .chapter__copy {
@@ -348,10 +348,10 @@
 .immersive-home .process-layout {
   position: relative;
   display: flex;
-  min-height: 100svh;
+  min-height: calc(100 * var(--svh, 1svh));
   flex-direction: column;
   justify-content: center;
-  padding: clamp(7rem, 11vh, 9rem) var(--gutter) clamp(3.5rem, 7vh, 5rem);
+  padding: clamp(7rem, calc(11 * var(--svh, 1svh)), 9rem) var(--gutter) clamp(3.5rem, calc(7 * var(--svh, 1svh)), 5rem);
 }
 
 .immersive-home .process-layout__intro {
@@ -1326,7 +1326,7 @@
 }
 
 .immersive-home .project-detail {
-  min-height: 100svh;
+  min-height: calc(100 * var(--svh, 1svh));
   padding: 8rem var(--gutter) 4rem;
   background: var(--paper-soft);
 }
@@ -1433,10 +1433,10 @@
   }
 
   .immersive-home .chapter {
-    min-height: 112svh;
+    min-height: calc(112 * var(--svh, 1svh));
     grid-template-columns: 1fr;
     align-items: end;
-    padding-top: 48svh;
+    padding-top: calc(48 * var(--svh, 1svh));
     padding-bottom: 7rem;
   }
 
