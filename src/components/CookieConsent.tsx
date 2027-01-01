@@ -1,12 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import { CONSENT_KEY, readSharedConsent, setTrackingConsent, shareConsent } from "@/lib/track";
 
 type Consent = "accepted" | "rejected";
 
 const STORAGE_KEY = CONSENT_KEY;
+/** Tady lišta nesmí zakrýt tlačítko k odeslání, proto má vlastní úspornou podobu. */
+const FORM_PATH = "/poptavka";
 
 function removeAnalyticsCookies(gaId: string) {
   (window as Window & Record<string, unknown>)[`ga-disable-${gaId}`] = true;
@@ -29,6 +32,8 @@ function removeAnalyticsCookies(gaId: string) {
 export function CookieConsent({ gaId }: { gaId?: string }) {
   const [ready, setReady] = useState(false);
   const [consent, setConsent] = useState<Consent | null>(null);
+  const [filling, setFilling] = useState(false);
+  const onForm = usePathname() === FORM_PATH;
 
   useEffect(() => {
     try {
@@ -63,6 +68,19 @@ export function CookieConsent({ gaId }: { gaId?: string }) {
     return () => window.removeEventListener("tn-open-cookie-settings", openSettings);
   }, [gaId]);
 
+  // Kdo začne vyplňovat, tomu se lišta usadí až pod formulář.
+  useEffect(() => {
+    if (!onForm) return;
+    const onFocus = (event: FocusEvent) => {
+      if (event.target instanceof Element && event.target.closest("main form")) setFilling(true);
+    };
+    document.addEventListener("focusin", onFocus);
+    return () => {
+      document.removeEventListener("focusin", onFocus);
+      setFilling(false);
+    };
+  }, [onForm]);
+
   if (!gaId) return null;
 
   const save = (nextConsent: Consent) => {
@@ -85,11 +103,11 @@ export function CookieConsent({ gaId }: { gaId?: string }) {
 
       {showPanel ? (
         <section
-          className="cookie-consent"
+          className={`cookie-consent${onForm ? " cookie-consent--form" : ""}`}
+          data-filling={onForm && filling ? "" : undefined}
           aria-labelledby="cookie-consent-title"
           aria-describedby="cookie-consent-description"
           role="dialog"
-          aria-modal="true"
         >
           <div className="cookie-consent__mark" aria-hidden="true">
             TN

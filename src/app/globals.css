@@ -148,6 +148,66 @@
   }
 }
 
+/* Poptávka: na počítači karta v prázdném levém sloupci, mimo formulář. */
+.cookie-consent--form {
+  right: auto;
+  left: clamp(1rem, 3vw, 3.25rem);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  width: min(25rem, 36vw);
+  margin-inline: 0;
+  padding: 1.15rem;
+  box-shadow: 0 0.75rem 2.5rem rgba(16, 38, 31, 0.14);
+}
+
+.cookie-consent--form .cookie-consent__mark,
+.cookie-consent--form .cookie-consent__eyebrow {
+  display: none;
+}
+
+.cookie-consent--form h2 {
+  font-size: 1.2rem;
+}
+
+.cookie-consent--form .cookie-consent__copy > p:last-child {
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.cookie-consent--form .cookie-consent__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.cookie-consent--form .cookie-consent__actions button {
+  min-height: 2.75rem;
+  padding: 0.6rem 0.5rem;
+}
+
+/* Kde vlevo není místo: lišta má na konci stránky vlastní prostor a nad obsahem jen dočasně plave. */
+@media (max-width: 860px), (max-height: 660px) {
+  body:has(> .cookie-consent--form) {
+    background: #ecefeb;
+  }
+
+  .cookie-consent--form {
+    position: sticky;
+    right: auto;
+    bottom: 0.75rem;
+    left: auto;
+    width: auto;
+    max-width: none;
+    margin: 0 clamp(1rem, 3vw, 3.25rem) 0.75rem;
+    padding: 0.9rem;
+    gap: 0.75rem;
+  }
+
+  .cookie-consent--form[data-filling] {
+    position: static;
+    box-shadow: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .cookie-consent {
     animation: none;
