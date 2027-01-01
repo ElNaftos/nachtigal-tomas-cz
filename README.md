@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# nachtigal-tomas.cz
 
-## Getting Started
+Osobní web a portfolio Tomáše Nachtigala. Živá verze: [www.nachtigal-tomas.cz](https://www.nachtigal-tomas.cz)
 
-First, run the development server:
+## Použité technologie
+
+- Next.js (App Router), React a TypeScript
+- Tailwind CSS a CSS moduly
+- Three.js přes React Three Fiber a GSAP pro 3D scénu na úvodní stránce
+- Hosting na Vercelu
+
+## Spuštění
+
+Potřebuješ Node.js 20.9 nebo novější.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Web pak běží na http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Příkaz | Co dělá |
+| --- | --- |
+| `npm run dev` | vývojový server |
+| `npm run typecheck` | kontrola typů |
+| `npm run build` | produkční sestavení |
+| `npm start` | spuštění sestavené verze |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Nastavení
 
-## Learn More
+Web funguje i bez proměnných prostředí. Přehled je v `.env.example`. Dokud není nastavené odesílání poptávek, formulář připraví zprávu do poštovního programu návštěvníka.
 
-To learn more about Next.js, take a look at the following resources:
+## Struktura
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+src/app          stránky a API
+src/components   komponenty, v immersive/ je 3D úvodní stránka
+src/data         projekty, služby a články
+src/hooks        sdílené React hooky
+src/lib          poptávky, měření a pomocné funkce
+docs/MERENI.md   přehled měřených událostí
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Texty stránek projektů, služeb a článků jsou v `src/data/seo`, mapa webu se z nich vytvoří sama. Projekty pro úvodní stránku jsou v `src/data/immersive-projects.ts`.
 
-## Deploy on Vercel
+## Nasazení
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Živý web se nasazuje z větve `main`. Každý push do ní spustí nasazení.
+- Úpravy vznikají ve vlastní větvi z aktuálního `origin/main` a mají vlastní náhled na Vercelu.
+- Před sloučením porovnej náhled s živým webem.
+- Nenasazuj přes `vercel --prod` změny, které nejsou v `main`. Další push by je přepsal.
+- Do `main` se nepoužívá `git push --force`.

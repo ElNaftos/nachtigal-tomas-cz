@@ -1,11 +1,13 @@
 {
   "name": "nachtigal-tomas-cz",
   "version": "0.1.0",
+  "description": "Osobní web a portfolio Tomáše Nachtigala",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@next/third-parties": "^16.2.10",
