@@ -22,7 +22,7 @@ export default function PrivacyPage() {
 
       <div className={styles.content}>
         <aside className={styles.meta}>
-          <p>Platné od 31. prosince 2026</p>
+          <p>Platné od 1. ledna 2027</p>
           <p>
             Tomáš Nachtigal<br />
             IČO 17739675<br />
@@ -83,6 +83,7 @@ export default function PrivacyPage() {
             <h2>Doba uchování</h2>
             <ul>
               <li>běžnou poptávkovou komunikaci zpravidla nejdéle 3 roky od jejího ukončení,</li>
+              <li>kopie zprávy z formuláře u služby Resend 30 dní,</li>
               <li>smluvní a účetní podklady po dobu stanovenou právními předpisy,</li>
               <li>analytická data na úrovni uživatele a události nejdéle 14 měsíců,</li>
               <li>analytické cookies podle jejich vlastní doby platnosti uvedené v zásadách cookies.</li>
@@ -93,7 +94,8 @@ export default function PrivacyPage() {
             <h2>Komu mohou být údaje zpřístupněny</h2>
             <p>
               Údaje mohou podle potřeby zpracovávat poskytovatel hostingu
-              Vercel, poskytovatel e-mailu a po udělení souhlasu společnost
+              Vercel, poskytovatel e-mailu, služba Resend (USA), která mi
+              doručuje zprávy z poptávkového formuláře, a po udělení souhlasu společnost
               Google Ireland Limited jako poskytovatel Google Analytics.
               Někteří dodavatelé mohou zapojovat subdodavatele mimo EU/EHP;
               předání se opírá o odpovídající právní mechanismy, zejména

@@ -16,6 +16,12 @@ export function deliveryMode(): DeliveryMode {
   return process.env.RESEND_API_KEY || process.env.LEAD_WEBHOOK_URL ? "send" : "mailto";
 }
 
+/** Do logu jde jen stav, nikdy obsah poptávky. */
+const accepted = (service: string) => (response: Response) => {
+  if (!response.ok) console.error(`Doručení poptávky: ${service} vrátil ${response.status}`);
+  return response.ok;
+};
+
 export async function deliver(lead: Lead): Promise<boolean> {
   const jobs: Promise<boolean>[] = [];
   const signal = AbortSignal.timeout(8_000);
@@ -45,7 +51,7 @@ export async function deliver(lead: Lead): Promise<boolean> {
             ...utm,
           ].join("\n"),
         }),
-      }).then((response) => response.ok),
+      }).then(accepted("Resend")),
     );
   }
 
@@ -60,7 +66,7 @@ export async function deliver(lead: Lead): Promise<boolean> {
         signal,
         headers: { "Content-Type": "application/json", "x-tn-signature": signature },
         body,
-      }).then((response) => response.ok),
+      }).then(accepted("Webhook")),
     );
   }
 
